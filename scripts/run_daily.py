@@ -1,0 +1,218 @@
+"""每日主流程。
+
+1) 时间守卫（马德里时间早上、周一到周五；手动触发时跳过）
+2) 读 arXiv 各分类 /new 页面 → 得到「最新一次公告」的日期与论文 ID
+3) 若该公告已入库 → 只补译 + 重建站点，然后结束
+4) 取元数据 → 引力波判定 → 翻译摘要 → 落盘 → 重建站点
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+import traceback
+from datetime import date
+
+from build_site import build
+from common import (
+    ANNOUNCE_DIR,
+    load_json,
+    load_settings,
+    load_state,
+    log,
+    madrid_now,
+    save_state,
+    setup_logging,
+    utc_now_iso,
+    write_json,
+)
+from fetch import Announcement, fetch_announcement, fetch_metadata, fetch_oai_ids
+from judge import Judge
+from llm import LLMClient
+
+
+def should_run(force: bool) -> tuple[bool, str]:
+    if force or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        return True, "手动触发"
+    settings = load_settings()
+    now = madrid_now()
+    tol = settings.get("run_hour_tolerance", [8, 11])
+    lo, hi = (min(tol), max(tol)) if tol else (8, 11)
+    if now.weekday() >= 5:
+        return False, f"今天是周{now.isoweekday()}，周末不运行"
+    if not (int(lo) <= now.hour <= int(hi)):
+        return False, f"当前马德里时间 {now:%H:%M}，不在运行窗口 {lo}-{hi} 点"
+    return True, f"马德里 {now:%Y-%m-%d %H:%M}"
+
+
+def collect_pending_translations() -> list[dict]:
+    """所有历史批次里还没有中文摘要的论文，用于补译。"""
+    pending: list[dict] = []
+    for path in sorted(ANNOUNCE_DIR.glob("*.json")):
+        data = load_json(path)
+        if not data:
+            continue
+        for p in data.get("papers", []):
+            if p.get("translation_status") != "ok" or not p.get("abstract_zh"):
+                pending.append(p)
+    return pending
+
+
+def persist_translations(papers: list[dict]) -> None:
+    """把补译结果按 ID 写回各自批次文件。"""
+    fresh = {p["id"]: p for p in papers if p.get("abstract_zh")}
+    if not fresh:
+        return
+    for path in sorted(ANNOUNCE_DIR.glob("*.json")):
+        data = load_json(path)
+        if not data:
+            continue
+        changed = False
+        for paper in data.get("papers", []):
+            src = fresh.get(paper.get("id"))
+            if src and not paper.get("abstract_zh"):
+                paper["abstract_zh"] = src["abstract_zh"]
+                paper["translation_status"] = src.get("translation_status", "ok")
+                paper["translated_at"] = src.get("translated_at")
+                changed = True
+        if changed:
+            write_json(path, data)
+
+
+def run(force: bool = False, no_translate: bool = False,
+        backfill_date: str | None = None) -> int:
+    settings = load_settings()
+    state = load_state()
+
+    ok, why = should_run(force)
+    if not ok:
+        log.info("跳过本次运行：%s", why)
+        return 0
+    log.info("开始运行：%s", why)
+
+    if backfill_date:
+        day = date.fromisoformat(backfill_date)
+        ids = fetch_oai_ids(day, settings.get("categories", []))
+        if not ids:
+            log.error("补抓 %s 没有得到任何记录", backfill_date)
+            return 1
+        announcement = Announcement(date=day, ids=ids, categories={},
+                                    total_new=len(ids), replacements=[],
+                                    per_category_date={}, source="OAI 补抓")
+    else:
+        announcement = fetch_announcement()
+    ann_date = announcement.date.isoformat()
+    archived = set(state.get("archived", []))
+
+    if ann_date in archived:
+        log.info("arXiv 最新公告 %s 已在库中（尚未有更新的一次公告），本轮只做补译与重建", ann_date)
+        if not no_translate:
+            pending = collect_pending_translations()
+            if pending:
+                stats = LLMClient(settings).translate_many(pending)
+                if stats["ok"]:
+                    persist_translations(pending)
+                if stats.get("fatal"):
+                    log.error("翻译接口不可用：%s", stats["fatal"])
+        state["last_run"] = utc_now_iso()
+        save_state(state)
+        build()
+        return 0
+
+    papers_meta = fetch_metadata(announcement.ids)
+    papers = []
+    for pid in announcement.ids:
+        meta = papers_meta.get(pid)
+        if not meta:
+            continue
+        # 补抓走的是 OAI 的"当天被修改"记录，含已发表论文的 v2/v3 更新，
+        # 只保留首版（v1），避免把旧论文的替换版当成新论文。
+        if backfill_date and str(meta.get("version", "1")) != "1":
+            continue
+        meta["announcement_date"] = ann_date
+        meta["listing_categories"] = announcement.categories.get(pid, [])
+        papers.append(meta)
+
+    included, excluded = Judge(settings).judge_all(papers)
+
+    if not no_translate:
+        stats = LLMClient(settings).translate_many(included)
+        if stats.get("fatal"):
+            log.error("翻译接口不可用（%s），本轮中文摘要标记为待补译", stats["fatal"])
+    else:
+        for p in included:
+            p.setdefault("translation_status", "pending")
+
+    batch = {
+        "announcement_date": ann_date,
+        "fetched_at": utc_now_iso(),
+        "source": announcement.source,
+        "total_new": announcement.total_new,
+        "categories_scanned": sorted(announcement.per_category_date.keys()),
+        "per_category_date": announcement.per_category_date,
+        "replacements_count": len(announcement.replacements),
+        "gw_count": len(included),
+        "papers": included,
+        "excluded": [
+            {"id": p["id"], "title": p.get("title", ""), "score": p.get("gw_score", 0)}
+            for p in excluded
+        ],
+    }
+    write_json(ANNOUNCE_DIR / f"{ann_date}.json", batch)
+
+    archived.add(ann_date)
+    state["archived"] = sorted(archived)
+    state["last_run"] = utc_now_iso()
+    state["failed_dates"] = [d for d in state.get("failed_dates", []) if d != ann_date]
+    save_state(state)
+
+    index = build()
+    pending = index.get("pending_total", 0)
+    print()
+    print("=" * 58)
+    print(f"公告日期      {ann_date}")
+    scope = (f"{len(announcement.per_category_date)} 个分类"
+             if announcement.per_category_date else "OAI 补抓")
+    print(f"该批新论文    {len(papers)} 篇（{scope}）")
+    print(f"引力波相关    {len(included)} 篇")
+    print(f"中文摘要      {sum(1 for p in included if p.get('translation_status') == 'ok')} 篇已译"
+          + (f"，{pending} 篇待补译" if pending else ""))
+    print(f"站点输出      _site/（最新批次 {index.get('latest')}）")
+    print("=" * 58)
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="arXiv 引力波每日公告")
+    parser.add_argument("--force", action="store_true", help="忽略时间窗口限制")
+    parser.add_argument("--no-translate", action="store_true", help="跳过翻译（调试用）")
+    parser.add_argument("--rebuild-only", action="store_true", help="只重建站点")
+    parser.add_argument("--backfill", metavar="YYYY-MM-DD",
+                        help="按公告日期补抓某一天（用于某次运行失败后补救）")
+    args = parser.parse_args()
+
+    setup_logging(verbose=bool(os.environ.get("GW_DEBUG")))
+    try:
+        if args.rebuild_only:
+            build()
+            return 0
+        return run(force=args.force or bool(args.backfill),
+                   no_translate=args.no_translate, backfill_date=args.backfill)
+    except Exception:
+        traceback.print_exc()
+        try:
+            state = load_state()
+            failed = state.setdefault("failed_dates", [])
+            today = date.today().isoformat()
+            if today not in failed:
+                failed.append(today)
+            state["last_error"] = traceback.format_exc(limit=3)
+            save_state(state)
+        except Exception:
+            pass
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,39 @@
+{
+  "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "astro-ph.CO",
+    "astro-ph.IM",
+    "astro-ph.SR",
+    "astro-ph.GA",
+    "hep-ph",
+    "hep-th",
+    "physics.ins-det",
+    "physics.data-an"
+  ],
+  "request_delay_sec": 3.0,
+  "user_agent": "gw-daily/0.1 (personal research digest; https://github.com)",
+  "announcement_timezone": "Europe/Madrid",
+  "run_hour_local": 8,
+  "run_hour_tolerance": [8, 9, 10, 11],
+  "judge": {
+    "threshold": 6.0,
+    "high_confidence_threshold": 14.0,
+    "llm_adjudicate": false,
+    "llm_band": [4.0, 6.0]
+  },
+  "translation": {
+    "enabled": true,
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "max_per_run": 80,
+    "timeout_sec": 90,
+    "retries": 2
+  },
+  "site": {
+    "title": "引力波每日公告",
+    "subtitle": "arXiv 最新一次公告中与引力波相关的论文",
+    "max_batches_in_index": 120
+  }
+}

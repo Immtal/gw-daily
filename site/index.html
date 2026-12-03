@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>引力波每日公告</title>
+<meta name="description" content="arXiv 最新一次公告中与引力波相关的论文，附中文摘要。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap head-inner">
+    <div>
+      <h1 id="site-title">引力波每日公告</h1>
+      <p class="sub" id="site-sub">arXiv 最新一次公告中与引力波相关的论文</p>
+    </div>
+    <div class="head-meta">
+      <div class="announce-date" id="announce-date">—</div>
+      <div class="gen" id="gen-time"></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="board">
+    <div class="stats">
+      <div class="stat"><span class="num" id="stat-gw">0</span><span class="lbl">篇引力波相关</span></div>
+      <div class="stat"><span class="num" id="stat-total">0</span><span class="lbl">篇该批新论文</span></div>
+      <div class="stat"><span class="num" id="stat-pending">0</span><span class="lbl">篇待补译</span></div>
+    </div>
+    <div class="tools">
+      <input id="search" type="search" placeholder="搜索标题、摘要、作者…" autocomplete="off">
+      <select id="date-select" aria-label="选择公告日期"></select>
+    </div>
+  </section>
+
+  <div id="notice" class="notice hidden"></div>
+  <section id="list" class="list"></section>
+  <div id="empty" class="empty hidden"></div>
+</main>
+
+<footer class="wrap foot">
+  <span>数据来源：arXiv.org 公告页 · 中文摘要为机器翻译，仅供参考，请以英文原文为准</span>
+  <span id="foot-extra"></span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

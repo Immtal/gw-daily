@@ -1,0 +1,69 @@
+name: gw-daily
+
+on:
+  schedule:
+    # GitHub cron 用 UTC。马德里早上 8 点 = 冬令 07:00 UTC / 夏令 06:00 UTC，
+    # 两个都排上，由 run_daily.py 的「马德里时间守卫」决定谁真正执行。
+    - cron: "0 6 * * 1-5"
+    - cron: "0 7 * * 1-5"
+  workflow_dispatch: {} # 网页上手动触发，用于首次测试
+
+permissions:
+  contents: write # 提交 data/
+  pages: write # 部署 Pages
+  id-token: write # deploy-pages 需要
+
+concurrency:
+  group: gw-daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 抓取公告 → 判定 → 翻译 → 生成站点
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          TZ: Europe/Madrid
+        run: python scripts/run_daily.py
+
+      - name: 提交数据
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "本次没有数据变化，跳过提交"
+          else
+            git commit -m "data: arXiv announcement $(date -u +%F)"
+            git push
+          fi
+
+      - name: 确保站点产物存在
+        # 时间守卫跳过时也要有 _site/，否则 Pages 部署会因找不到产物而失败
+        run: test -d _site || python scripts/run_daily.py --rebuild-only
+
+      - name: 打包站点
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
