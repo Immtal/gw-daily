@@ -103,9 +103,12 @@ def run(force: bool = False, no_translate: bool = False,
     else:
         announcement = fetch_announcement()
     ann_date = announcement.date.isoformat()
-    archived = set(state.get("archived", []))
+    # 以磁盘上的批次文件为准做一次对齐，避免 state 丢字段导致重复处理
+    archived = set(state.get("archived", [])) | {p.stem for p in ANNOUNCE_DIR.glob("*.json")}
+    # 手动触发（Run workflow）= 立即刷新，即使这一批已归档也重跑一遍
+    refresh = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
 
-    if ann_date in archived:
+    if ann_date in archived and not refresh:
         log.info("arXiv 最新公告 %s 已在库中（尚未有更新的一次公告），本轮只做补译与重建", ann_date)
         if not no_translate:
             pending = collect_pending_translations()
@@ -143,6 +146,16 @@ def run(force: bool = False, no_translate: bool = False,
     else:
         for p in included:
             p.setdefault("translation_status", "pending")
+
+    # 重跑同一批时，保留已经翻好的中文摘要
+    previous = load_json(ANNOUNCE_DIR / f"{ann_date}.json") or {}
+    old_map = {p["id"]: p for p in previous.get("papers", [])}
+    for paper in included:
+        old = old_map.get(paper["id"])
+        if old and old.get("abstract_zh") and not paper.get("abstract_zh"):
+            paper["abstract_zh"] = old["abstract_zh"]
+            paper["translation_status"] = old.get("translation_status", "ok")
+            paper["translated_at"] = old.get("translated_at")
 
     batch = {
         "announcement_date": ann_date,

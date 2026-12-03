@@ -76,24 +76,27 @@ def load_batches() -> list[dict]:
 
 
 def find_gaps(dates: list[str], state: dict) -> list[str]:
-    """找出应该抓、但没抓到的公告日（周一至周五）。"""
-    parsed = sorted({date.fromisoformat(d) for d in dates if d})
-    gaps: list[str] = []
+    """找出"本该有、却没有"的公告日。
+
+    只检查最近一次归档之后的日期——归档开始之前的空白属于历史，不该报成缺口；
+    今天也不算（公告可能还没发布），所以只看到昨天为止。
+    """
+    parsed = sorted({date.fromisoformat(d) for d in dates if d}, reverse=True)
     if not parsed:
-        return gaps
+        return []
+    today = madrid_now().date()
+    latest = parsed[0]
+    gaps: list[str] = []
+    cur = latest + timedelta(days=1)
+    while cur < today:
+        if cur.weekday() < 5:
+            gaps.append(cur.isoformat())
+        cur += timedelta(days=1)
     for d in state.get("failed_dates", []) or []:
         if d not in dates:
             gaps.append(d)
-    if len(parsed) >= 2:
-        cur = parsed[0]
-        today = date.today()
-        while cur <= today:
-            if cur.weekday() < 5 and cur.isoformat() not in dates:
-                gaps.append(cur.isoformat())
-            cur += timedelta(days=1)
-        # 只保留最近 14 天内的缺口，避免历史噪音
-        gaps = [g for g in gaps if (today - date.fromisoformat(g)).days <= 14]
-    return sorted(set(gaps), reverse=True)
+    return sorted({g for g in gaps
+                   if (today - date.fromisoformat(g)).days <= 14}, reverse=True)
 
 
 def build() -> dict:
@@ -123,6 +126,7 @@ def build() -> dict:
         pending_total += pending
         write_json(data_dir / f"batch-{batch['announcement_date']}.json", {
             "date": batch["announcement_date"],
+            "source": batch.get("source", ""),
             "total_new": batch.get("total_new", 0),
             "gw_count": len(papers),
             "pending": pending,
