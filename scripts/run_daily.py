@@ -140,7 +140,16 @@ def run(force: bool = False, no_translate: bool = False,
     included, excluded = Judge(settings).judge_all(papers)
 
     if not no_translate:
-        stats = LLMClient(settings).translate_many(included)
+        client = LLMClient(settings)
+        # 先把历史批次里欠下的中文补上，再翻今天这批，避免 key 挂过一天后旧文章永远待补译
+        current_ids = {p["id"] for p in included}
+        backlog = [p for p in collect_pending_translations() if p.get("id") not in current_ids]
+        if backlog:
+            log.info("补译历史待补译 %d 篇", len(backlog))
+            back_stats = client.translate_many(backlog, limit=min(30, client.max_per_run))
+            if back_stats["ok"]:
+                persist_translations(backlog)
+        stats = client.translate_many(included)
         if stats.get("fatal"):
             log.error("翻译接口不可用（%s），本轮中文摘要标记为待补译", stats["fatal"])
     else:
