@@ -87,6 +87,17 @@ def run(force: bool = False, no_translate: bool = False,
 
     ok, why = should_run(force)
     if not ok:
+        # 代码/数据推送触发的运行不做抓取，但顺手把欠下的中文补掉，并重建站点
+        if os.environ.get("GITHUB_EVENT_NAME") == "push":
+            log.info("推送触发（%s）：跳过抓取，只补译欠账并重建站点", why)
+            if not no_translate:
+                pending = collect_pending_translations()
+                if pending:
+                    stats = LLMClient(settings).translate_many(pending)
+                    if stats["ok"]:
+                        persist_translations(pending)
+            build()
+            return 0
         log.info("跳过本次运行：%s", why)
         return 0
     log.info("开始运行：%s", why)
