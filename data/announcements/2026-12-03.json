@@ -28,7 +28,7 @@
   "physics.data-an": "2026-12-03"
  },
  "replacements_count": 103,
- "gw_count": 31,
+ "gw_count": 26,
  "papers": [
   {
    "id": "2612.02558",
@@ -325,6 +325,42 @@
    "translated_at": "2026-12-03T16:18:11Z"
   },
   {
+   "id": "2612.04060",
+   "title": "First post-Newtonian waveforms and gravitational memory from quasi-circular inspirals of spontaneously scalarized charged black holes",
+   "abstract": "We derive the Fourier phase, tensor amplitudes, and secular null displacement memory through relative first post-Newtonian (1PN) order for quasi-circular inspirals of nonrotating, spontaneously scalarized charged black holes in Einstein--scalar--Maxwell theory with an even exponential gauge coupling. Isolated black-hole solutions matched at fixed electric charge and horizon area supply the masses and scalar responses. In the tensor quadrupole-driven (QD) regime, we expand to first order in additional radiation and nonlinear radiative source corrections, keeping the full conservative charge dependence. The leading dipole flux promotes higher-order sources, wave tails, and orbital harmonics through the sixth into the relative-1PN waveform. We also obtain waveforms for dipole-driven (DD) inspirals and for vanishing leading dipoles with finite additional quadrupole radiation. Matched binaries illustrate all three regimes. When both charge-to-mass ratios agree between the bodies, the leading dipoles cancel. A general relativity (GR) fit can then reproduce the leading phase and amplitude by adjusting the masses and distance. For the sequence studied here, the 1PN phase and the accumulated memory distinguish the two waveforms. For a scalarized charged black hole with a neutral Schwarzschild companion, increasing the matched charges strengthens dipole radiation, accelerates the inspiral, and further reduces the phase, spectral amplitude, and accumulated memory relative to GR over the same frequency interval. Scalar and electric radiation enter the memory with different angular weights, providing information beyond their combined power in the phase.",
+   "authors": [
+    "Pawan Kumar Gupta",
+    "Antonio De Felice",
+    "Shinji Tsujikawa"
+   ],
+   "categories": [
+    "gr-qc"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "",
+   "submitted": "",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.04060",
+   "abs_url": "https://arxiv.org/abs/2612.04060",
+   "announcement_date": "2026-12-03",
+   "listing_categories": [
+    "gr-qc"
+   ],
+   "gw_score": 63.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "后牛顿",
+    "引力波记忆",
+    "PN波形",
+    "旋近"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "translation_status": "pending",
+   "abstract_zh": null
+  },
+  {
    "id": "2612.03636",
    "title": "Phase Transitions and Gravitational Waves from Breaking a Non-Abelian Dark Symmetry",
    "abstract": "Gravitational waves offer a unique probe of a dark sector with only weak coupling to the Standard Model particles, if it includes spontaneous symmetry breaking that proceeds via a first-order phase transition. Using dimensional reduction, we construct the temperature-dependent effective potential at the supersoft scale for models with U(1) and SU(4) gauge symmetry. We compute the parameters characterizing the phase transition, finding a significant dependence on the choice of the hard matching scale in the non-Abelian case. We determine the resulting stochastic gravitational wave background and discuss prospects for its observation. We focus on a scenario with SU(4) symmetry where the lightest dark baryon serves as dark matter candidate.",
@@ -470,82 +506,6 @@
    "abstract_zh": "Kerr黑洞的灰体因子（greybody factors）精确描述了双黑洞并合的频域铃宕（ringdown）振幅，构成了近期提出的用于铃宕分析的GreyRing模型的基础。在此，我们将该框架推广至多个角通道。首先，我们对GW250114进行多模频域分析，在主导的$(2,2)$多极之外纳入$(4,4)$多极。纳入$(4,4)$多极后，对于$120$至$160\\,$Hz之间的较低频率截断，得到贝叶斯因子（Bayes factors）$\\log_{10} B\\simeq0.5$-$1.45$。当两个多极被赋予独立的残余参数时，由$(4,4)$推断出的质量和自旋虽然较宽，但与由$(2,2)$推断出的结果一致。其次，我们纳入了自旋诱导的旋量球谐函数（spin-weighted spherical harmonics）与椭球谐函数（spheroidal harmonics）之间的混合。混合矩阵完全由残余质量和自旋确定，不引入额外的自由参数。纳入混合后，模型与球谐$(3,2)$和$(4,3)$多极之间的失配（mismatch）分别从$O(10^{-2})$降至$O(10^{-5})$和$O(10^{-4})$。最后，我们讨论了一种针对高自旋残余的反射率增强混合机制，其中次主导的椭球模式在主导球谐$(2,2)$多极的高频谱上留下可见印记。",
    "translation_status": "ok",
    "translated_at": "2026-12-03T16:18:18Z"
-  },
-  {
-   "id": "2612.03518",
-   "title": "Energy bookkeeping in black-hole growth",
-   "abstract": "Accretion and mergers make black holes (BHs) grow, and in doing so they release energy and change the rotational energy that the BH holds. We give a systematic account of how the mass-energy supplied in these processes is divided among three channels: the energy radiated to infinity, the rotational energy stored in the BH, which is in principle extractable, and the irreducible mass, which is locked in irreversibly. For prograde conservative accretion through the innermost stable circular orbit, the rotational energy gained exceeds the radiated energy over the broad spin range $0.0722<\\ahat<0.9993$, the result preserved by radiation-reaction corrections up to just below the corresponding saturation spins. Numerical-relativity merger fits show that, for quasicircular nonspinning binaries, stored rotational energy in the remnant exceeds radiated energy for mass ratios $q\\gtrsim0.0894$; this relation also holds across most of the eccentricities and spin configurations explored. Observationally, this relation is satisfied by all binary BH mergers with released source parameters in the LIGO-Virgo-KAGRA catalogs from GWTC-1 through GWTC-5.0. Our studies connect BH mechanics (thermodynamics), growth, and energy extraction, showing that across most astrophysically relevant parameters, BH growth builds a rotational reservoir larger than the energy it directly radiates. This result helps us understand energy supply and transfer in extreme environments and enables studies of energy extraction from BHs to be more astrophysically meaningful.",
-   "authors": [
-    "S. -R. Zhang",
-    "Jose F. Rodriguez-Ruiz"
-   ],
-   "categories": [
-    "astro-ph.HE",
-    "gr-qc"
-   ],
-   "primary_category": "astro-ph.HE",
-   "comment": "Comments are welcome!",
-   "submitted": "2026-12-02T09:48:11Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.03518v1",
-   "abs_url": "https://arxiv.org/abs/2612.03518",
-   "announcement_date": "2026-12-03",
-   "listing_categories": [
-    "gr-qc",
-    "astro-ph.HE"
-   ],
-   "gw_score": 49.0,
-   "gw_confidence": "high",
-   "gw_evidence": [
-    "LIGO",
-    "Virgo",
-    "KAGRA",
-    "GWTC",
-    "数值相对论"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "吸积和并合使黑洞（black holes，BHs）增长，并在此过程中释放能量并改变黑洞所持有的转动能。我们系统性地阐述了这些过程中提供的质能如何在三个通道之间分配：辐射到无穷远的能量、储存在黑洞中原则上可提取的转动能，以及不可逆地锁定的不可约质量。对于通过最内稳定圆轨道的顺行保守吸积，在宽广的自旋范围 $0.0722<\\ahat<0.9993$ 内，获得的转动能超过辐射能量，这一结果在辐射反作用修正下保持至略低于相应饱和自旋处。数值相对论并合拟合表明，对于准圆非自旋双星，当质量比 $q\\gtrsim0.0894$ 时，残余天体中的储存转动能超过辐射能量；这一关系在所探索的大多数偏心率和自旋构型中也成立。从观测上看，LIGO-Virgo-KAGRA 目录中从 GWTC-1 到 GWTC-5.0 所有释放了源参数的双黑洞并合均满足这一关系。我们的研究将黑洞力学（热力学）、增长和能量提取联系起来，表明在大多数天体物理相关参数范围内，黑洞增长所构建的转动储库大于其直接辐射的能量。这一结果有助于我们理解极端环境中的能量供给与转移，并使黑洞能量提取的研究更具天体物理意义。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-03T16:18:20Z"
-  },
-  {
-   "id": "2612.03533",
-   "title": "Radiated versus stored energy in black hole growth",
-   "abstract": "Black-hole (BH) accretion and mergers drive BH growth and power the most energetic phenomena in the universe, yet how much of the energy is retained as transformable rotational energy remains unclear. Using the irreducible mass to split a Kerr BH into an irreducible part and a transformable rotational reservoir, we trace the evolution of each energy channel and compare the radiated and stored energies across different growth processes. We find a general yet nontrivial energy relation: across most of the astrophysically relevant parameter space, BH growth builds a rotational reservoir larger than the energy it directly radiates. Observationally, this relation is satisfied by all 273 binary BH mergers with well-constrained source parameters in the LIGO--Virgo--KAGRA catalogs from GWTC-1 through GWTC-5.0. This result clarifies how energy is supplied and transferred in extreme environments, places studies of energy extraction from BHs on a firmer astrophysical footing, and connects BH mechanics, growth, and energy extraction.",
-   "authors": [
-    "S. -R. Zhang"
-   ],
-   "categories": [
-    "astro-ph.HE",
-    "gr-qc"
-   ],
-   "primary_category": "astro-ph.HE",
-   "comment": "8 pages, 2 figures. Comments are welcome!",
-   "submitted": "2026-12-02T09:54:02Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.03533v1",
-   "abs_url": "https://arxiv.org/abs/2612.03533",
-   "announcement_date": "2026-12-03",
-   "listing_categories": [
-    "gr-qc",
-    "astro-ph.HE"
-   ],
-   "gw_score": 45.0,
-   "gw_confidence": "high",
-   "gw_evidence": [
-    "LIGO",
-    "Virgo",
-    "KAGRA",
-    "GWTC"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "黑洞（BH）吸积与并合驱动黑洞增长，并驱动宇宙中能量最高的现象，然而其中有多少能量被保留为可转化的转动能仍不清楚。利用不可约质量将克尔黑洞（Kerr BH）拆分为不可约部分与可转化的转动能储库，我们追踪各能量通道的演化，并比较不同增长过程中的辐射能量与储存能量。我们发现一个普遍但非平凡的能量关系：在天体物理相关参数空间的大部分区域，黑洞增长所构建的转动能储库大于其直接辐射的能量。在观测上，LIGO--Virgo--KAGRA 目录中从 GWTC-1 到 GWTC-5.0 的所有 273 个源参数约束良好的双黑洞并合均满足这一关系。该结果阐明了极端环境中能量如何被供给与转移，为黑洞能量提取研究奠定了更坚实的天体物理基础，并将黑洞力学、增长与能量提取联系起来。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-03T16:18:23Z"
   },
   {
    "id": "2612.02809",
@@ -768,45 +728,6 @@
    "translated_at": "2026-12-03T16:18:32Z"
   },
   {
-   "id": "2612.02588",
-   "title": "Supermassive Black Hole Accretion Rates and Mass Growth During Galaxy Mergers",
-   "abstract": "Galaxy mergers induce tidal torques that concentrate gas in the centers of merging galaxies, triggering accretion onto their supermassive black holes (SMBHs). However, the accretion rates and subsequent SMBH mass growth during galaxy mergers have not been well measured observationally. We address this gap using a sample of close galaxy pairs at z < 0.2 in the Sloan Digital Sky Survey, where one galaxy in each pair hosts a broad-line active galactic nucleus (AGN) for which we can measure a robust SMBH mass using the single-epoch virial method. These SMBH mass estimates enable a direct measurement of the Eddington ratio, and we find that the median Eddington ratio of AGNs in galaxy mergers is 1.2 times higher than that of AGNs in nonmergers. Eddington ratios are also systematically higher in major mergers, secondary galaxies, and SMBHs that are undermassive relative to the stellar bulge mass. In fact, we find that the most undermassive SMBHs have the highest Eddington ratios. We also find that a SMBH in a galaxy merger grows in mass by a median of 22% during an accretion episode. Such an accretion event during a galaxy merger drives the typical SMBH mass ratio up by 4%. Our results are significant because they imply higher SMBH spins, stronger gravitational waves from SMBH binaries detected by pulsar timing arrays and LISA, higher velocity gravitational-wave recoil kicks from merged SMBHs, and aid in the buildup of surprisingly massive, high redshift SMBHs detected by the James Webb Space Telescope.",
-   "authors": [
-    "Julia M. Comerford",
-    "Maggie C. Huber"
-   ],
-   "categories": [
-    "astro-ph.GA",
-    "astro-ph.CO",
-    "astro-ph.HE"
-   ],
-   "primary_category": "astro-ph.GA",
-   "comment": "Accepted for publication in ApJ",
-   "submitted": "2026-12-01T19:00:05Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.02588v1",
-   "abs_url": "https://arxiv.org/abs/2612.02588",
-   "announcement_date": "2026-12-03",
-   "listing_categories": [
-    "astro-ph.HE",
-    "astro-ph.CO",
-    "astro-ph.GA"
-   ],
-   "gw_score": 38.0,
-   "gw_confidence": "high",
-   "gw_evidence": [
-    "引力波",
-    "LISA",
-    "脉冲星计时阵"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "星系并合会引发潮汐力矩，将气体聚集在并合星系的核心，从而触发对其超大质量黑洞（SMBHs）的吸积。然而，星系并合过程中的吸积率及随后的超大质量黑洞质量增长尚未得到很好的观测测量。我们利用斯隆数字巡天中z < 0.2的近距星系对样本来填补这一空白，其中每一对中的一个星系拥有宽线活动星系核（AGN），我们可以使用单历元维里方法为其测量稳健的超大质量黑洞质量。这些超大质量黑洞质量估计使得能够直接测量爱丁顿比，我们发现星系并合中活动星系核的爱丁顿比中位数比非并合中活动星系核的高1.2倍。爱丁顿比在主要并合、次要星系以及相对于恒星核球质量而言质量偏低的超大质量黑洞中也系统性地更高。事实上，我们发现质量最低估的超大质量黑洞具有最高的爱丁顿比。我们还发现，星系并合中的超大质量黑洞在一次吸积事件期间质量中位数增长22%。星系并合期间的此类吸积事件使典型的超大质量黑洞质量比提高4%。我们的结果具有重要意义，因为它们意味着更高的超大质量黑洞自旋、脉冲星计时阵列和LISA探测到的超大质量黑洞双星产生更强的引力波、并合后的超大质量黑洞产生更高速度的引力波反冲踢、并有助于解释詹姆斯·韦布空间望远镜探测到的令人惊讶的、高质量高红移超大质量黑洞的形成。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-03T16:18:34Z"
-  },
-  {
    "id": "2612.02660",
    "title": "Finite-temperature effects on the mass, radius, and love of neutron stars",
    "abstract": "Neutron stars are commonly modeled at zero temperature. However, finite-temperature effects can modify their structure and tidal response, motivating an assessment of the zero-temperature approximation used to interpret gravitational waves from binary inspirals and in young proto-neutron stars. Within a low-temperature equation of state, we compare two limiting thermal prescriptions, isentropic and globally thermally equilibrated, within a common finite-temperature expansion of the equation of state, assuming $β$-equilibrium. The stellar models incorporate a crust and an ideal-gas surface extension to describe the transition from the high-density core to the stellar surface. We investigate the resulting effects on mass-radius and tidal deformability relations, including the temperature-induced displacement of the cold $Λ$-$C$ and binary Love relations for SLy4, as well as the binary tidal deformability as a function of chirp mass. Our results demonstrate how the radial distribution of thermal support affects the neutron star structure and tidal observables.",
@@ -963,43 +884,6 @@
    "translated_at": "2026-12-03T16:18:41Z"
   },
   {
-   "id": "2511.00425",
-   "title": "Structural Properties of Magnetized Neutron Stars under f (R, T ) Gravity Framework",
-   "abstract": "The current work investigates the structural properties of neutron stars in the presence of a strong magnetic field within the framework of f(R,T) modified gravity, where the matter-geometry coupling leads to deviations from general relativity at high matter densities. We present here the mass-radius sequences, as well as the mass and pressure distributions for various values of the modified gravity parameter and the central magnetic field. The modified Tolman-Oppenheimer- Volkoff equations are numerically solved using isotropic equations of state, specifically the APR, FPS, and SLy models. Comparing the corresponding results in the context of general relativity suggests that more negative values of the modified gravity parameter result in higher maximum gravitational masses. In contrast, strong central magnetic fields of up to 1018 Gauss cause only a slight decrease in maximum mass without disrupting spherical symmetry. Our findings are in agreement with the observed data from GW170817, PSR and NICER.",
-   "authors": [
-    "Charul Rathod",
-    "M. Mishra",
-    "Prasanta Kumar Das"
-   ],
-   "categories": [
-    "gr-qc",
-    "astro-ph.HE",
-    "hep-th",
-    "nucl-th"
-   ],
-   "primary_category": "gr-qc",
-   "comment": "",
-   "submitted": "2025-11-01T06:34:15Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2511.00425v1",
-   "abs_url": "https://arxiv.org/abs/2511.00425",
-   "announcement_date": "2026-12-03",
-   "listing_categories": [
-    "hep-th"
-   ],
-   "gw_score": 12.0,
-   "gw_confidence": "medium",
-   "gw_evidence": [
-    "事件编号"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "当前工作研究了在f(R,T)修正引力框架下，强磁场存在时中子星的结构性质，其中物质-几何耦合导致在高物质密度下偏离广义相对论。我们给出了不同修正引力参数和中心磁场值下的质量-半径序列，以及质量和压力分布。修正的Tolman-Oppenheimer-Volkoff方程采用各向同性状态方程数值求解，具体为APR、FPS和SLy模型。与广义相对论下的相应结果比较表明，修正引力参数越负，最大引力质量越高。相反，高达10^18高斯的强中心磁场仅导致最大质量略微降低，而不破坏球对称性。我们的发现与GW170817、PSR和NICER的观测数据一致。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-03T16:18:43Z"
-  },
-  {
    "id": "2612.02505",
    "title": "Eccentric spinning-particle dynamics in the Cardoso-Hernquist spacetime",
    "abstract": "Accurate modeling of extreme-mass-ratio inspirals (EMRIs) must include the spin of the secondary and, possibly, matter around the central black hole. How this matter changes the effect of the spin on eccentric orbits remains largely unexplored. We determine the conservative dynamics of a spinning small body on an eccentric orbit around a black hole in a Cardoso-Hernquist halo, using the Mathisson-Papapetrou-Dixon equations to first order in the spin and the halo compactness, including their coupling. This coupling describes how the halo changes the force that curvature exerts on a spinning body and cannot be captured by separate spin and halo calculations. We give closed-form expressions for how the halo and this coupling shift the separatrix between bound and plunging orbits. Piovano [Phys. Rev. D 113, 064024 (2026)] showed that labeling orbits at fixed eccentricity keeps the spin corrections finite near the separatrix of a Kerr black hole. We show that a halo breaks this property and construct a labeling that keeps the relative corrections to the periastron advance finite. The main effect of the halo on orbits deep inside it is a common redshift of all orbital frequencies. This redshift mimics a heavier black hole. The periastron advance depends only on a ratio of frequencies and therefore cancels this redshift. What remains of the halo effect is its much weaker local signature. These results provide ingredients for gravitational-wave models that include both the spin of the small body and its environment.",
@@ -1030,44 +914,6 @@
    "abstract_zh": "对极端质量比旋近（EMRI）的精确建模必须包含次级天体的自旋，并且可能还需考虑中心黑洞周围的物质。这些物质如何改变自旋对偏心轨道的影响，目前仍很大程度上未被探索。我们确定了一个自旋小天体在Cardoso-Hernquist暗晕中绕黑洞偏心轨道运动的保守动力学，使用Mathisson-Papapetrou-Dixon方程，展开至自旋和暗晕致密度的第一阶，并包含二者的耦合。该耦合描述了暗晕如何改变曲率对自旋天体施加的力，无法通过分别计算自旋和暗晕来捕捉。我们给出了暗晕及该耦合如何移动束缚轨道与 plunging 轨道之间分界线的闭式表达式。Piovano [Phys. Rev. D 113, 064024 (2026)] 表明，在固定偏心率下标记轨道可使自旋修正在Kerr黑洞分界线附近保持有限。我们表明暗晕破坏了这一性质，并构造了一种标记方式，使近星点进动的相对修正保持有限。暗晕对其深处轨道的主要效应是所有轨道频率的共同红移。该红移模拟了一个更重的黑洞。近星点进动仅依赖于频率之比，因此抵消了该红移。暗晕效应剩余的是其弱得多的局部特征。这些结果为同时包含小天体自旋及其环境的引力波模型提供了要素。",
    "translation_status": "ok",
    "translated_at": "2026-12-03T16:18:45Z"
-  },
-  {
-   "id": "2612.02582",
-   "title": "Transient Cosmic Strings",
-   "abstract": "Long-lived cosmic strings from a global $U(1)$ symmetry, such as the Peccei--Quinn (PQ) symmetry, are expected if the symmetry breaks after inflation. We study instead a PQ field that starts with an almost homogeneous radial displacement much larger than its vacuum expectation value, as can result from inflationary fluctuations or from a coupling to the inflaton or to curvature. When the field oscillates in its quartic potential, parametric resonance amplifies its fluctuations until it is fully fragmented. Combining analytic estimates with 3D lattice simulations, we show that string loops are then produced in periodic bursts, each time the average field crosses the origin. Once the oscillations end, the field settles on one side of the vacuum manifold, so that the resulting transient string network is biased and decays shortly afterwards; only for a small set of initial displacements is the network weakly biased and long-lived. Our results therefore do not support the expectation that parametric resonance leads to symmetry restoration and to a long-lived string network. We also compute the spectrum and abundance of the axions produced. Observational implications for axion dark matter, domain walls and gravitational waves are discussed in companion papers.",
-   "authors": [
-    "Marco Gorghetto",
-    "Riccardo Natale",
-    "Geraldine Servant"
-   ],
-   "categories": [
-    "hep-ph",
-    "astro-ph.CO",
-    "hep-th"
-   ],
-   "primary_category": "hep-ph",
-   "comment": "23 pages, 13 figures + appendix",
-   "submitted": "2026-12-01T19:00:04Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.02582v1",
-   "abs_url": "https://arxiv.org/abs/2612.02582",
-   "announcement_date": "2026-12-03",
-   "listing_categories": [
-    "astro-ph.CO",
-    "hep-ph",
-    "hep-th"
-   ],
-   "gw_score": 10.0,
-   "gw_confidence": "medium",
-   "gw_evidence": [
-    "引力波"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "来自全局$U(1)$对称性（例如Peccei--Quinn（PQ）对称性）的长寿命宇宙弦，如果该对称性在暴胀之后破缺，则预期会产生。我们转而研究这样一种PQ场：其初始具有几乎均匀的径向位移，且该位移远大于其真空期望值，这可以由暴胀涨落或与暴胀子或曲率的耦合产生。当该场在其四次势中振荡时，参量共振会放大其涨落，直至其完全碎裂。结合解析估计与三维格点模拟，我们表明，每当平均场穿过原点时，就会周期性地爆发式产生弦环。一旦振荡结束，该场会落在真空流形的一侧，因此所产生的瞬态弦网络是有偏的，并会在不久后衰减；只有在少数初始位移下，该网络才是弱有偏的且长寿命的。因此，我们的结果并不支持参量共振会导致对称性恢复并产生长寿命弦网络的预期。我们还计算了所产生的轴子的谱与丰度。对轴子暗物质、畴壁和引力波的观测意义在配套论文中讨论。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-03T16:18:47Z"
   },
   {
    "id": "2612.02618",
@@ -1179,44 +1025,6 @@
    "abstract_zh": "脉冲星计时阵列分析通常将随机信号建模为使用截断傅里叶表示的高斯过程。在此类方法中，似然的计算成本随傅里叶频率数呈二次增长，而频率数本身必须随观测时间增加；同时，谱形状通常被假定为幂律，以限制模型的维度。在本工作中，我们提出将计时残差中的时间相关分量建模为高斯连续时间自回归滑动平均（Continuous-time AutoRegressive Moving Average, CARMA）过程。这些过程可以表述为线性高斯状态空间模型，其似然通过卡尔曼滤波进行评估，计算成本随观测数呈线性增长。在此状态空间框架中，我们演示了如何考虑脉冲星计时数据的主要分量，包括历元相关白噪声、（色散）红噪声以及计时模型误差，后者通过使用卡尔曼滤波的扩散初始化被精确边缘化。CARMA阶数和参数通过乘积空间马尔可夫链蒙特卡洛采样器恢复，该采样器使用并行回火同时探索模型阶数和其他噪声参数。在模拟数据集上，我们测试了白噪声参数与注入的CARMA分量的恢复，并通过恢复具有幂律谱的高斯过程证明了CARMA模型的灵活性。该方法作为开源Python包发布，带有C后端，以加速卡尔曼滤波递归。我们认为状态空间表述是标准高斯过程流程的一个有前景的替代方案。",
    "translation_status": "ok",
    "translated_at": "2026-12-03T16:18:52Z"
-  },
-  {
-   "id": "2612.04307",
-   "title": "Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes",
-   "abstract": "The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Their formation channel, isolated binaries or star clusters, remains a key open question. Here, we present a Bayesian inference study comparing their orbital periods, eccentricities, and mass ratios with two synthetic populations of detectable dormant BHs: one formed in low-mass young star clusters, simulated with the $N$-body code PeTar coupled with SEVN, and one formed through isolated binary evolution, simulated with SEVN under the same assumptions. With this approach, we aim to quantify how many dormant BHs formed dynamically in clusters. Our simulations indicate that $71_{-16}^{+11}\\%$ of all dormant BHs form in clusters, but, as they are harder to detect, they make up only $43_{-16}^{+16}\\%$ of the detected sample. The combined model is strongly preferred over purely isolated ($\\ln\\mathcal{B}=5.1$) and purely dynamical ($\\ln\\mathcal{B}=8.4$) models. If $\\sim16\\%$ of stars form in low-mass bound clusters, clusters are $\\sim4$ times more efficient per unit stellar mass than the field at forming detectable Gaia BHs. We classify eight systems, including Gaia BH1 and BH3, as likely to originate from clusters and ten as isolated, while six remain undetermined. Eccentricity is the main discriminant: all cluster-originated systems have $e \\geq 0.43$, while most isolated ones have $e\\leq0.21$. Using a weakly modelled inference method, we estimate the lower edge of the pair-instability mass gap to be at $\\sim43.7^{+7.1}_{-6.3}\\,$M$_\\odot$, consistent with gravitational-wave constraints. Our simulations indicate that, under state-of-the-art assumptions for natal kicks and binary evolution, both isolated binary evolution and cluster dynamics play a role in the evolution of dormant BHs.",
-   "authors": [
-    "Daniel Marín Pina",
-    "Stefano Rinaldi",
-    "Michela Mapelli",
-    "Christian Burt",
-    "Víctor López Oller"
-   ],
-   "categories": [
-    "astro-ph.GA",
-    "astro-ph.SR"
-   ],
-   "primary_category": "astro-ph.GA",
-   "comment": "9 pages, 6 figures, to be submitted to A&A",
-   "submitted": "2026-12-02T18:39:38Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.04307v1",
-   "abs_url": "https://arxiv.org/abs/2612.04307",
-   "announcement_date": "2026-12-03",
-   "listing_categories": [
-    "astro-ph.SR",
-    "astro-ph.GA"
-   ],
-   "gw_score": 10.0,
-   "gw_confidence": "medium",
-   "gw_evidence": [
-    "引力波"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "Gaia Data Release 4（DR4）包含26个候选休眠黑洞（black holes，BHs），它们位于具有明亮伴星的分离双星中，这是首个规模足以开展族群研究的样本。其形成通道——孤立双星或星团——仍是一个关键未解问题。在此，我们开展了一项贝叶斯推断研究，将它们的轨道周期、偏心率和质量比与两个可探测休眠黑洞的合成族群进行比较：一个形成于低质量年轻星团中，使用$N$体代码PeTar结合SEVN模拟；另一个通过孤立双星演化形成，在相同假设下使用SEVN模拟。通过这种方法，我们旨在量化有多少休眠黑洞在星团中通过动力学形成。我们的模拟表明，所有休眠黑洞中有$71_{-16}^{+11}\\%$形成于星团中，但由于它们更难被探测，它们仅占探测样本的$43_{-16}^{+16}\\%$。组合模型强烈优于纯孤立模型（$\\ln\\mathcal{B}=5.1$）和纯动力学模型（$\\ln\\mathcal{B}=8.4$）。如果约$16\\%$的恒星形成于低质量束缚星团中，则星团在形成可探测Gaia黑洞方面，每单位恒星质量的效率约为场星的4倍。我们将八个系统（包括Gaia BH1和BH3）归类为可能起源于星团，十个归类为孤立起源，另有六个尚无法确定。偏心率是主要判别量：所有星团起源系统的$e \\geq 0.43$，而大多数孤立系统的$e\\leq0.21$。使用弱建模推断方法，我们估计对不稳定性质量间隙的下边缘位于$\\sim43.7^{+7.1}_{-6.3}\\,$M$_\\odot$，与引力波约束一致。我们的模拟表明，在关于诞生 kicks 和双星演化的当前最先进假设下，孤立双星演化和星团动力学在休眠黑洞的演化中都发挥作用。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-03T16:18:54Z"
   }
  ],
  "excluded": [
@@ -1284,11 +1092,6 @@
    "id": "2612.03771",
    "title": "Analysis of General Relativistic Effects in the SCOPE Mission",
    "score": 0.0
-  },
-  {
-   "id": "2612.04060",
-   "title": "First post-Newtonian waveforms and gravitational memory from quasi-circular inspirals of spontaneously scalarized charged black holes",
-   "score": 21.0
   },
   {
    "id": "2612.04160",
@@ -2409,6 +2212,37 @@
    "id": "2612.03137",
    "title": "Bayesian Optimal Experimental Design for Time-zero determination",
    "score": 0.0
+  },
+  {
+   "id": "2612.03518",
+   "title": "Energy bookkeeping in black-hole growth",
+   "score": 49.0
+  },
+  {
+   "id": "2612.02582",
+   "title": "Transient Cosmic Strings",
+   "score": 10.0
+  },
+  {
+   "id": "2612.03533",
+   "title": "Radiated versus stored energy in black hole growth",
+   "score": 45.0
+  },
+  {
+   "id": "2612.02588",
+   "title": "Supermassive Black Hole Accretion Rates and Mass Growth During Galaxy Mergers",
+   "score": 38.0
+  },
+  {
+   "id": "2511.00425",
+   "title": "Structural Properties of Magnetized Neutron Stars under f (R, T ) Gravity Framework",
+   "score": 12.0
+  },
+  {
+   "id": "2612.04307",
+   "title": "Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes",
+   "score": 10.0
   }
- ]
+ ],
+ "rejudged_at": "2026-12-03T22:50:00Z"
 }

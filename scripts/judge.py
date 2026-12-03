@@ -30,6 +30,8 @@ class Judge:
         self.negative = [(p["tag"], float(p["w"]), re.compile(p["re"], re.I))
                          for p in lexicon.get("negative", [])]
         self.hard_negative_tags = {t for t, w, _ in self.negative if w <= -6}
+        # 事件编号（GW170817 之类）通常只是"和观测一致"的引用，单独看待
+        self.event_tags = {"事件编号"}
 
         overrides = load_overrides()
         self.force_include = dict(overrides.get("force_include", {}))
@@ -71,8 +73,12 @@ class Judge:
             if h["w"] > 0 and h["tag"] not in evidence:
                 evidence.append(h["tag"])
 
+        centrality, role = self._centrality(hits_title, hits_abs, title, abstract)
+
         verdict = {
             "score": score,
+            "centrality": centrality,
+            "role": role,
             "evidence": evidence[:6],
             "negative_evidence": [h["tag"] for h in negatives][:4],
             "in_title": any(h["w"] > 0 for h in hits_title),
@@ -99,11 +105,60 @@ class Judge:
         # 必须有至少一个"核心词"（权重 >= 7）：引力波/探测器/PTA/事件编号/铃宕…
         # 只靠 graviton、tidal deformability 这类外围词的，不算引力波工作。
         has_core = max_pos >= 7
-        included = score >= self.threshold and has_core
+        included = score >= self.threshold and has_core and centrality >= 2
         confidence = "high" if score >= self.high_threshold else ("medium" if included else "low")
-        note = None if included or not (score >= self.threshold) else "仅有外围词命中，缺少核心证据"
+        if included:
+            note = None
+        elif not (score >= self.threshold):
+            note = None
+        elif not has_core:
+            note = "仅有外围词命中，缺少核心证据"
+        else:
+            note = "引力波只是顺带提及（不在标题、也不在摘要开头），主体不是引力波"
         verdict.update(included=included, confidence=confidence, mode="rule", note=note)
         return verdict
+
+    # ------------------------------------------------------------------ #
+    @staticmethod
+    def _sentences(text: str) -> list[str]:
+        parts = re.split(r"(?<=[.!?])\s+", text or "")
+        return [p for p in parts if p.strip()]
+
+    def _centrality(self, hits_title, hits_abs, title: str, abstract: str) -> tuple[int, str]:
+        """判断引力波在文中的角色，而不仅是"出现过没有"。
+
+        主体（centrality >= 2）：
+          - 标题里就有关键词（含事件编号）            +2
+          - 摘要第一句就出现强关键词                  +2
+          - 摘要前两句出现强关键词                    +1
+          - 摘要中出现 2 个及以上不同的强关键词        +1
+        顺带提及（centrality 0~1）：只在摘要后段出现，或仅引用 GW170817 之类的观测约束。
+        """
+        core_title = [h for h in hits_title if h["w"] >= 7]
+        strong_tags = {h["tag"] for h in hits_abs
+                       if h["w"] >= 7 and h["tag"] not in self.event_tags}
+
+        def has_strong(text: str) -> bool:
+            for tag, weight, pattern in self.positive:
+                if weight < 7 or tag in self.event_tags:
+                    continue
+                if pattern.search(text):
+                    return True
+            return False
+
+        sentences = self._sentences(abstract)
+        first = sentences[0] if sentences else ""
+        lead = " ".join(sentences[:2])
+
+        score = 2 if core_title else 0
+        if first and has_strong(first):
+            score += 2
+        elif lead and has_strong(lead):
+            score += 1
+        if len(strong_tags) >= 2:
+            score += 1
+
+        return score, ("主体" if score >= 2 else "顺带提及")
 
     # ------------------------------------------------------------------ #
     def gray_zone(self, papers: Iterable[dict]) -> list[dict]:
