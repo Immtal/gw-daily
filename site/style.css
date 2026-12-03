@@ -5,22 +5,23 @@
 
 :root {
   --read: 16.5px;
-  --bg: #fbfaf7;
-  --bg-soft: #f3f0e9;
-  --panel: #ffffff;
-  --ink: #1b1a17;
-  --ink-2: #423f39;
-  --body: #242220;
-  --muted: #78736a;
-  --faint: #857f75;
-  --line: #e6e1d7;
-  --line-strong: #d2cabb;
-  --accent: #2c4a63;
-  --accent-soft: rgba(44, 74, 99, .07);
-  --ok: #2f6b4f;
-  --warn: #96692a;
-  --bad: #9c4a3a;
-  --shadow: 0 1px 2px rgba(28, 26, 22, .045);
+  /* 护眼纸感：背景不用纯白（降低整体亮度、偏暖），文字不用纯黑（降低极端对比） */
+  --bg: #f4f1e8;
+  --bg-soft: #ece7da;
+  --panel: #faf7f0;
+  --ink: #2b2823;
+  --body: #3b362e;
+  --ink-2: #4a443b;
+  --muted: #6b655a;
+  --faint: #7c7568;
+  --line: #e2dbc9;
+  --line-strong: #d0c7b3;
+  --accent: #3f5b63;
+  --accent-soft: rgba(63, 91, 99, .07);
+  --ok: #3f7355;
+  --warn: #8a6a2e;
+  --bad: #8e4a3c;
+  --shadow: 0 1px 2px rgba(60, 52, 38, .05);
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
            "Songti SC", "Noto Serif SC", "Source Han Serif SC", serif;
   --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",

@@ -54,10 +54,10 @@ async function getJSON(url) {
 function initTheme() {
   const forced = new URL(location.href).searchParams.get('theme');
   const saved = localStorage.getItem('gw-theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  // 默认浅色；只有你手动切过深色才记住（不跟随系统，避免打开就是深色）
   const theme = (forced === 'dark' || forced === 'light')
     ? forced
-    : (saved || (prefersDark ? 'dark' : 'light'));
+    : (saved || 'light');
   document.documentElement.dataset.theme = theme;
   $('#theme-toggle').textContent = theme === 'dark' ? '☀' : '◐';
   $('#theme-toggle').addEventListener('click', () => {
