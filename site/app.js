@@ -69,6 +69,26 @@ function initTheme() {
 }
 
 /* ------------------------------------------------------------------ */
+/* 阅读字号 */
+function initReadSize() {
+  const order = ['s', 'm', 'l'];
+  let size = localStorage.getItem('gw-read');
+  if (!order.includes(size)) size = 'm';
+  const btn = $('#read-toggle');
+  const apply = (v) => {
+    document.documentElement.dataset.read = v;
+    btn.style.fontSize = { s: '11px', m: '13px', l: '15px' }[v];
+    btn.title = { s: '字号：小（点击切换）', m: '字号：标准（点击切换）', l: '字号：大（点击切换）' }[v];
+  };
+  apply(size);
+  btn.addEventListener('click', () => {
+    size = order[(order.indexOf(size) + 1) % order.length];
+    localStorage.setItem('gw-read', size);
+    apply(size);
+  });
+}
+
+/* ------------------------------------------------------------------ */
 /* 数据 */
 async function loadBatch(date) {
   if (store.batches.has(date)) return store.batches.get(date);
@@ -381,6 +401,7 @@ async function route() {
 /* ------------------------------------------------------------------ */
 async function boot() {
   initTheme();
+  initReadSize();
   try {
     store.index = await getJSON('data/index.json');
   } catch (err) {

@@ -4,11 +4,13 @@
 ---------------------------------------------------------------- */
 
 :root {
+  --read: 16.5px;
   --bg: #fbfaf7;
   --bg-soft: #f3f0e9;
   --panel: #ffffff;
   --ink: #1b1a17;
   --ink-2: #423f39;
+  --body: #242220;
   --muted: #78736a;
   --faint: #857f75;
   --line: #e6e1d7;
@@ -33,6 +35,7 @@
   --panel: #1d2025;
   --ink: #ddd8ce;
   --ink-2: #c8c3b8;
+  --body: #d9d4ca;
   --muted: #9d978c;
   --faint: #8b857a;
   --line: #2a2d33;
@@ -61,7 +64,7 @@ body {
 
 a { color: inherit; }
 
-.shell { width: min(720px, calc(100% - 48px)); margin: 0 auto; }
+.shell { width: min(680px, calc(100% - 48px)); margin: 0 auto; }
 
 .skip {
   position: absolute; left: -9999px; top: 0; padding: 10px 16px;
@@ -208,7 +211,7 @@ main { padding: 44px 0 20px; min-height: 60vh; }
 .paper h2 {
   margin: 0 0 8px;
   font-family: var(--serif);
-  font-size: 20.5px; font-weight: 600; line-height: 1.42;
+  font-size: 21px; font-weight: 600; line-height: 1.5;
   letter-spacing: -.005em;
 }
 .paper h2 a { text-decoration: none; }
@@ -217,8 +220,8 @@ main { padding: 44px 0 20px; min-height: 60vh; }
 .authors { margin: 0 0 16px; color: var(--muted); font-size: 13px; line-height: 1.6; }
 
 .abstract-zh {
-  margin: 0; color: var(--ink-2); font-size: 16px; line-height: 1.95;
-  letter-spacing: .01em;
+  margin: 0; color: var(--body); font-size: var(--read); line-height: 1.9;
+  letter-spacing: .015em;
   display: -webkit-box; -webkit-line-clamp: 8; -webkit-box-orient: vertical; overflow: hidden;
 }
 .abstract-zh.open { display: block; -webkit-line-clamp: unset; }
@@ -338,3 +341,21 @@ main { padding: 44px 0 20px; min-height: 60vh; }
   .search-wrap { max-width: none; }
   .count-hint { display: none; }
 }
+
+
+/* ---------- 阅读字号档位 ---------- */
+html[data-read="s"] { --read: 15px; }
+html[data-read="m"] { --read: 16.5px; }
+html[data-read="l"] { --read: 18px; }
+html[data-read="l"] .paper h2 { font-size: 22px; }
+html[data-read="s"] .paper h2 { font-size: 20px; }
+
+.read-toggle {
+  min-width: 30px; height: 30px; margin-left: 2px;
+  display: grid; place-items: center;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--muted);
+  font: 600 12px/1 var(--sans); cursor: pointer;
+  transition: color .15s, border-color .15s;
+}
+.read-toggle:hover { color: var(--ink); border-color: var(--line-strong); }
