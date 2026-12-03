@@ -6,7 +6,10 @@ on:
     # 两个都排上，由 run_daily.py 的「马德里时间守卫」决定谁真正执行。
     - cron: "0 6 * * 1-5"
     - cron: "0 7 * * 1-5"
-  workflow_dispatch: {} # 网页上手动触发，用于首次测试
+  push:
+    # 改代码/改样式后自动重新部署（机器人用 GITHUB_TOKEN 提交数据不会触发，避免循环）
+    branches: [main]
+  workflow_dispatch: {} # 网页上手动触发
 
 permissions:
   contents: write # 提交 data/

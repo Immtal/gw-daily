@@ -10,7 +10,7 @@
   --ink: #1b1a17;
   --ink-2: #423f39;
   --muted: #78736a;
-  --faint: #a8a29a;
+  --faint: #857f75;
   --line: #e6e1d7;
   --line-strong: #d2cabb;
   --accent: #2c4a63;
@@ -27,20 +27,21 @@
 }
 
 [data-theme="dark"] {
-  --bg: #101113;
-  --bg-soft: #16181b;
-  --panel: #17191c;
-  --ink: #eae7df;
-  --ink-2: #c6c2b9;
-  --muted: #8f8a80;
-  --faint: #66625a;
-  --line: #24262a;
-  --line-strong: #34373d;
-  --accent: #a3c1dc;
-  --accent-soft: rgba(163, 193, 220, .09);
-  --ok: #71c090;
-  --warn: #d9a75f;
-  --bad: #d98d7c;
+  /* 背景不要压到纯黑：纯黑 + 亮白会形成光晕（halation），中文密排时最伤眼 */
+  --bg: #17191d;
+  --bg-soft: #1d2025;
+  --panel: #1d2025;
+  --ink: #ddd8ce;
+  --ink-2: #c8c3b8;
+  --muted: #9d978c;
+  --faint: #8b857a;
+  --line: #2a2d33;
+  --line-strong: #3a3e45;
+  --accent: #a9c5df;
+  --accent-soft: rgba(169, 197, 223, .10);
+  --ok: #79c396;
+  --warn: #d9a95f;
+  --bad: #d9927f;
   --shadow: none;
 }
 
@@ -55,13 +56,12 @@ body {
   font-family: var(--sans);
   font-size: 16px;
   line-height: 1.75;
-  -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 a { color: inherit; }
 
-.shell { width: min(880px, calc(100% - 48px)); margin: 0 auto; }
+.shell { width: min(720px, calc(100% - 48px)); margin: 0 auto; }
 
 .skip {
   position: absolute; left: -9999px; top: 0; padding: 10px 16px;
@@ -166,8 +166,8 @@ main { padding: 44px 0 20px; min-height: 60vh; }
 .search-wrap { position: relative; flex: 1; max-width: 420px; }
 #search {
   width: 100%; padding: 10px 14px;
-  border: 1px solid var(--line); border-radius: 999px;
-  background: var(--panel); color: var(--ink);
+  border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--bg-soft); color: var(--ink);
   font-family: var(--sans); font-size: 14px; outline: none;
   transition: border-color .15s, box-shadow .15s;
 }
@@ -217,7 +217,8 @@ main { padding: 44px 0 20px; min-height: 60vh; }
 .authors { margin: 0 0 16px; color: var(--muted); font-size: 13px; line-height: 1.6; }
 
 .abstract-zh {
-  margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.92;
+  margin: 0; color: var(--ink-2); font-size: 16px; line-height: 1.95;
+  letter-spacing: .01em;
   display: -webkit-box; -webkit-line-clamp: 8; -webkit-box-orient: vertical; overflow: hidden;
 }
 .abstract-zh.open { display: block; -webkit-line-clamp: unset; }
