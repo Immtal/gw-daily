@@ -131,6 +131,8 @@ class LLMClient:
             temperature=0.1,
         )
         out = re.sub(r"^```.*?\n|```$", "", out, flags=re.S).strip()
+        # 模型偶尔会在行首带空格/换行，中文正文里这些会变成突兀的空隙
+        out = re.sub(r"[ \t]*\r?\n[ \t]*", "", out)
         if not has_cjk(out):
             raise LLMUnavailable("译文不含中文")
         if len(out) < max(20, len(text) * 0.2):
