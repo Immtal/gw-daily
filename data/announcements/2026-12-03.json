@@ -28,7 +28,7 @@
   "physics.data-an": "2026-12-03"
  },
  "replacements_count": 103,
- "gw_count": 26,
+ "gw_count": 25,
  "papers": [
   {
    "id": "2612.02558",
@@ -547,41 +547,6 @@
    "abstract_zh": "许多形成通道预测偏心极端质量比旋近（EMRI）。我们首次研究相对论性偏心盘-EMRI相互作用。对于超音速EMRI，当EMRI偏心率超过盘纵横比时，旋近通常比引力波辐射预测的\\textit{更慢}。因此，晚期旋近中的小偏心率可能在空间引力波探测器观测到的引力波波形中留下依赖于吸积盘的印记，为测量AGN吸积盘内区的这些性质开辟了途径。",
    "translation_status": "ok",
    "translated_at": "2026-12-03T16:18:24Z"
-  },
-  {
-   "id": "2612.02501",
-   "title": "Graviton propagator and gravitational radiation in Palatini bumblebee gravity",
-   "abstract": "We derive the complete physical propagator of Palatini bumblebee gravity around flat spacetime with a constant vector vacuum $b^μ$, keeping the full dependence on the curvature coupling $ξ$ at quadratic order. For wave covectors $p_μ$ with $b\\cdot p\\ne0$, two tensor modes satisfy $p^2+ξ(b\\cdot p)^2=0$, and two vector modes contribute a pole on the physical light cone for nonzero mixing. The tensor pole and its residue for conserved sources agree with those of the metric formulation. The Palatini propagator is regular at generic points of $(b\\cdot p)^2=b^2p^2$. For a spacelike vacuum, data homogeneous along the preferred direction admit a massive norm oscillation. Its transverse tide has zero trace, and its longitudinal amplitude is fixed by its mass. At a particular negative coupling, this oscillator carries positive energy with no linear metric tide. We derive the quadrupole field of a localized source and evaluate it for a prescribed circular binary. A spacelike vacuum changes both the tensor arrival time and the ratio of the transverse strains. Under the emission assumptions for GW170817, the arrival delay gives $-1.4\\times10^{-15}\\lesssim ξB^2\\lesssim 6.0\\times10^{-15}$ for a timelike vacuum of norm $B$ in its rest frame. For a spacelike vacuum the timing constraint depends on the source direction.",
-   "authors": [
-    "A. A. Araújo Filho",
-    "N. Heidari"
-   ],
-   "categories": [
-    "gr-qc"
-   ],
-   "primary_category": "gr-qc",
-   "comment": "",
-   "submitted": "2026-11-30T15:26:51Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.02501v1",
-   "abs_url": "https://arxiv.org/abs/2612.02501",
-   "announcement_date": "2026-12-03",
-   "listing_categories": [
-    "gr-qc"
-   ],
-   "gw_score": 42.0,
-   "gw_confidence": "high",
-   "gw_evidence": [
-    "引力辐射",
-    "引力子",
-    "事件编号"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "我们推导了Palatini大黄蜂引力在具有常矢量真空$b^μ$的平直时空周围的完整物理传播子，在二次阶上保留了对曲率耦合$ξ$的完整依赖。对于满足$b\\cdot p\\ne0$的波余矢量$p_μ$，两个张量模式满足$p^2+ξ(b\\cdot p)^2=0$，并且当混合非零时，两个矢量模式在物理光锥上贡献一个极点。守恒源对应的张量极点及其留数与度规表述的结果一致。Palatini传播子在$(b\\cdot p)^2=b^2p^2$的一般点处是正则的。对于类空真空，沿优先方向均匀的数据允许存在一个质量性模量振荡。其横向潮汐具有零迹，其纵向振幅由其质量固定。在某个特定的负耦合下，该振子携带正能量且没有线性度规潮汐。我们推导了局域源的四极场，并针对一个指定的圆轨道双星系统进行了计算。类空真空同时改变张量到达时间和横向应变的比值。在GW170817的发射假设下，对于在其静止系中范数为$B$的类时真空，到达延迟给出$-1.4\\times10^{-15}\\lesssim ξB^2\\lesssim 6.0\\times10^{-15}$。对于类空真空，时间约束依赖于源的方向。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-03T16:18:26Z"
   },
   {
    "id": "2612.03013",
@@ -2243,6 +2208,11 @@
    "id": "2612.04307",
    "title": "Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes",
    "score": 10.0
+  },
+  {
+   "id": "2612.02501",
+   "title": "Graviton propagator and gravitational radiation in Palatini bumblebee gravity",
+   "score": 42.0
   }
  ],
  "rejudged_at": "2026-12-03T22:50:00Z"

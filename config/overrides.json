@@ -1,5 +1,7 @@
 {
-  "_comment": "人工修正名单。force_include / force_exclude 里填 arXiv ID（不带版本号）。这是你反馈『这篇该进/不该进』后，我改动的最小单位，改完重跑即可生效，不需要动规则。",
-  "force_include": {},
-  "force_exclude": {}
+ "_comment": "人工修正名单。force_include / force_exclude 里填 arXiv ID（不带版本号）。这是你反馈『这篇该进/不该进』后，我改动的最小单位，改完重跑即可生效，不需要动规则。",
+ "force_include": {},
+ "force_exclude": {
+  "2612.02501": "修改引力理论推导（bumblebee/Palatini），主体不是引力波"
+ }
 }

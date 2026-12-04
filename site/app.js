@@ -174,7 +174,7 @@ function paperHTML(p) {
       <p>${esc(p.abstract)}</p>
     </details>
     <div class="paper-foot">
-      <span class="evidence">${ev ? `<em>命中</em> ${esc(ev)}` : ''}</span>
+      <span class="evidence">${ev ? `<em>标签</em> ${esc(ev)}` : ''}</span>
       <span class="links">
         <a href="${esc(p.abs_url)}" target="_blank" rel="noopener">摘要页</a>
         <a href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF</a>

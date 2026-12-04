@@ -33,17 +33,16 @@ from llm import LLMClient
 
 
 def should_run(force: bool) -> tuple[bool, str]:
+    """是否需要执行。
+
+    GitHub 的定时任务可能延迟几小时（实测有一次晚了 7 小时），所以这里不再限制
+    "必须在早上 8-11 点"——是否真的抓取，由"这一次公告是否已经入库"决定，
+    重复运行只会重建站点，不会重复发布。
+    """
     if force or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         return True, "手动触发"
-    settings = load_settings()
     now = madrid_now()
-    tol = settings.get("run_hour_tolerance", [8, 11])
-    lo, hi = (min(tol), max(tol)) if tol else (8, 11)
-    if now.weekday() >= 5:
-        return False, f"今天是周{now.isoweekday()}，周末不运行"
-    if not (int(lo) <= now.hour <= int(hi)):
-        return False, f"当前马德里时间 {now:%H:%M}，不在运行窗口 {lo}-{hi} 点"
-    return True, f"马德里 {now:%Y-%m-%d %H:%M}"
+    return True, f"定时/推送触发（马德里 {now:%Y-%m-%d %H:%M}）"
 
 
 def collect_pending_translations() -> list[dict]:
@@ -87,17 +86,6 @@ def run(force: bool = False, no_translate: bool = False,
 
     ok, why = should_run(force)
     if not ok:
-        # 代码/数据推送触发的运行不做抓取，但顺手把欠下的中文补掉，并重建站点
-        if os.environ.get("GITHUB_EVENT_NAME") == "push":
-            log.info("推送触发（%s）：跳过抓取，只补译欠账并重建站点", why)
-            if not no_translate:
-                pending = collect_pending_translations()
-                if pending:
-                    stats = LLMClient(settings).translate_many(pending)
-                    if stats["ok"]:
-                        persist_translations(pending)
-            build()
-            return 0
         log.info("跳过本次运行：%s", why)
         return 0
     log.info("开始运行：%s", why)
