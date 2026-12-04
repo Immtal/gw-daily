@@ -196,6 +196,25 @@ function ledeHTML(batch) {
   return `<p class="lede">本次公告共 ${batch.total_new ?? 0} 篇新论文，其中 <strong>${batch.gw_count ?? 0}</strong> 篇与引力波相关。${approx}</p>`;
 }
 
+function renderMath(root) {
+  if (typeof renderMathInElement !== 'function') {
+    window.addEventListener('load', () => renderMath(root), { once: true });
+    return;
+  }
+  try {
+    renderMathInElement(root, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false },
+        { left: '\\(', right: '\\)', display: false },
+        { left: '\\[', right: '\\]', display: true },
+      ],
+      throwOnError: false,
+      ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+    });
+  } catch (err) { /* 公式渲染失败不影响正文 */ }
+}
+
 function papersSection(batch) {
   const papers = batch.papers || [];
   if (!papers.length) {
@@ -230,6 +249,7 @@ function bindPapers(batch) {
     list.innerHTML = items.length
       ? items.map(paperHTML).join('')
       : '<div class="empty"><p>没有匹配的论文。</p><p>试试更短的关键词。</p></div>';
+    renderMath(list);
     attachExpanders();
   };
   input.addEventListener('input', (e) => { store.query = e.target.value; render(); });
@@ -237,6 +257,7 @@ function bindPapers(batch) {
 }
 
 function attachExpanders() {
+  renderMath(document.body);
   document.querySelectorAll('.abstract-zh').forEach((el) => {
     if (el.scrollHeight <= el.clientHeight + 6) return;
     const btn = document.createElement('button');
