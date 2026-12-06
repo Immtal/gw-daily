@@ -296,3 +296,16 @@ def latest_archived(state: dict) -> date | None:
     dates = [parse_iso_date(d) for d in state.get("archived", [])]
     dates = [d for d in dates if d]
     return max(dates) if dates else None
+
+
+def peek_announcement_date() -> date | None:
+    """只读一个分类的公告页，快速判断"最新一次公告是哪天"。
+
+    用于让每天多次的空转运行只发一个请求就退出。
+    """
+    try:
+        resp = http_get(LIST_URL.format(cat="gr-qc"), timeout=60)
+        return parse_listing(resp.text, "gr-qc").announcement_date
+    except Exception as exc:
+        log.warning("探测公告日期失败：%s", exc)
+        return None

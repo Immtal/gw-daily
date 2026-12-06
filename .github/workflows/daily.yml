@@ -6,10 +6,15 @@ on:
     # 所以刻意错开整点、并排多个时间点：谁先跑到谁负责发布，其余的运行
     # 发现该批已入库只会重建站点，不会重复发布。
     # UTC 06:13 = 马德里 07:13（冬令），UTC 07:53 = 马德里 08:53。
-    - cron: "13 6 * * 1-5"
-    - cron: "43 6 * * 1-5"
-    - cron: "13 7 * * 1-5"
-    - cron: "43 7 * * 1-5"
+    - cron: "5 4 * * 1-5"
+    - cron: "25 4 * * 1-5"
+    - cron: "45 4 * * 1-5"
+    - cron: "5 5 * * 1-5"
+    - cron: "25 5 * * 1-5"
+    - cron: "45 5 * * 1-5"
+    - cron: "5 6 * * 1-5"
+    - cron: "25 6 * * 1-5"
+    - cron: "45 6 * * 1-5"
   push:
     # 改代码/改样式后自动重新部署（机器人用 GITHUB_TOKEN 提交数据不会触发，避免循环）
     branches: [main]
@@ -51,10 +56,15 @@ jobs:
           git add data
           if git diff --cached --quiet; then
             echo "本次没有数据变化，跳过提交"
-          else
-            git commit -m "data: arXiv announcement $(date -u +%F)"
-            git push
+            exit 0
           fi
+          git commit -m "data: arXiv announcement $(date -u +%F)"
+          # 多个定时任务可能同时在跑，push 前先 rebase，冲突就重试
+          for i in 1 2 3 4; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            echo "推送冲突，重试第 $i 次"; sleep 5
+          done
+          echo "推送失败"; exit 1
 
       - name: 确保站点产物存在
         # 时间守卫跳过时也要有 _site/，否则 Pages 部署会因找不到产物而失败

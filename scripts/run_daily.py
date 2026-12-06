@@ -12,7 +12,7 @@ import argparse
 import os
 import sys
 import traceback
-from datetime import date
+from datetime import date, timedelta
 
 from build_site import build
 from common import (
@@ -27,7 +27,8 @@ from common import (
     utc_now_iso,
     write_json,
 )
-from fetch import Announcement, fetch_announcement, fetch_metadata, fetch_oai_ids
+from fetch import (Announcement, fetch_announcement, fetch_metadata, fetch_oai_ids,
+                   peek_announcement_date)
 from judge import Judge
 from llm import LLMClient
 
@@ -79,8 +80,37 @@ def persist_translations(papers: list[dict]) -> None:
             write_json(path, data)
 
 
+def archived_dates() -> set[str]:
+    """已归档的公告日期 = state 记录 ∪ 磁盘上的批次文件。"""
+    state = load_state()
+    return set(state.get("archived", [])) | {p.stem for p in ANNOUNCE_DIR.glob("*.json")}
+
+
+def heal_missing_days(no_translate: bool) -> int:
+    """补抓"最近几天该有却没有"的公告批次。
+
+    只补最近一次归档之后的日期，不会把历史里被人工删掉的批次复活。
+    """
+    have = archived_dates()
+    parsed = sorted(date.fromisoformat(d) for d in have if d)
+    if not parsed:
+        return 0
+    floor, today = parsed[0], madrid_now().date()
+    start = max(floor + timedelta(days=1), today - timedelta(days=8))
+    healed = 0
+    cur = start
+    while cur < today:
+        iso = cur.isoformat()
+        if cur.weekday() < 5 and iso not in have:
+            log.warning("检测到缺口：%s 没有批次，自动补抓", iso)
+            run(force=True, no_translate=no_translate, backfill_date=iso, heal=False)
+            healed += 1
+        cur += timedelta(days=1)
+    return healed
+
+
 def run(force: bool = False, no_translate: bool = False,
-        backfill_date: str | None = None) -> int:
+        backfill_date: str | None = None, heal: bool = True) -> int:
     settings = load_settings()
     state = load_state()
 
@@ -89,6 +119,10 @@ def run(force: bool = False, no_translate: bool = False,
         log.info("跳过本次运行：%s", why)
         return 0
     log.info("开始运行：%s", why)
+
+    if heal and not backfill_date:
+        if heal_missing_days(no_translate):
+            state = load_state()  # 补抓过，重新读取
 
     if backfill_date:
         day = date.fromisoformat(backfill_date)
@@ -100,6 +134,22 @@ def run(force: bool = False, no_translate: bool = False,
                                     total_new=len(ids), replacements=[],
                                     per_category_date={}, source="OAI 补抓")
     else:
+        # 轻量预检：只读一个分类就能知道最新公告是哪天，避免 9 个定时任务
+        # 每次都把 10 个分类全抓一遍
+        peek = peek_announcement_date()
+        if (peek and peek.isoformat() in archived_dates()
+                and os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch"):
+            log.info("最新公告 %s 已入库，本轮只补译与重建", peek)
+            if not no_translate:
+                pending = collect_pending_translations()
+                if pending:
+                    stats = LLMClient(settings).translate_many(pending)
+                    if stats["ok"]:
+                        persist_translations(pending)
+            state["last_run"] = utc_now_iso()
+            save_state(state)
+            build()
+            return 0
         announcement = fetch_announcement()
     ann_date = announcement.date.isoformat()
     # 以磁盘上的批次文件为准做一次对齐，避免 state 丢字段导致重复处理
