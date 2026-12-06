@@ -120,9 +120,7 @@ def run(force: bool = False, no_translate: bool = False,
         return 0
     log.info("开始运行：%s", why)
 
-    if heal and not backfill_date:
-        if heal_missing_days(no_translate):
-            state = load_state()  # 补抓过，重新读取
+    # 不做"第二天补缺"：每天的结果必须在当天早上拿到，失败就在当天的下一个时段重试
 
     if backfill_date:
         day = date.fromisoformat(backfill_date)

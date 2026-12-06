@@ -47,7 +47,16 @@ jobs:
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           TZ: Europe/Madrid
-        run: python scripts/run_daily.py
+        run: |
+          # 同一次运行内重试 3 次：网络抖动、arXiv 限流、翻译接口偶发失败都能自愈，
+          # 不必等下一个时段。只有连续 3 次都失败才会让这个 job 变红。
+          for i in 1 2 3; do
+            echo "—— 第 $i 次尝试 ——"
+            if python scripts/run_daily.py; then exit 0; fi
+            echo "第 $i 次失败，60 秒后重试"
+            sleep 60
+          done
+          echo "三次尝试均失败"; exit 1
 
       - name: 提交数据
         run: |
