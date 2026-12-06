@@ -122,6 +122,11 @@ def run(force: bool = False, no_translate: bool = False,
 
     # 不做"第二天补缺"：每天的结果必须在当天早上拿到，失败就在当天的下一个时段重试
 
+    # 手动触发时勾了 "refresh" 才强制重抓；外部定时器的 dispatch 不带这个参数，
+    # 已归档就快速退出（约 1 秒），不会反复消耗抓取和翻译
+    refresh = (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+               and str(os.environ.get("INPUT_REFRESH", "")).lower() in {"1", "true", "yes"})
+
     if backfill_date:
         day = date.fromisoformat(backfill_date)
         ids = fetch_oai_ids(day, settings.get("categories", []))
@@ -135,8 +140,7 @@ def run(force: bool = False, no_translate: bool = False,
         # 轻量预检：只读一个分类就能知道最新公告是哪天，避免 9 个定时任务
         # 每次都把 10 个分类全抓一遍
         peek = peek_announcement_date()
-        if (peek and peek.isoformat() in archived_dates()
-                and os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch"):
+        if peek and peek.isoformat() in archived_dates() and not refresh:
             log.info("最新公告 %s 已入库，本轮只补译与重建", peek)
             if not no_translate:
                 pending = collect_pending_translations()
@@ -152,8 +156,6 @@ def run(force: bool = False, no_translate: bool = False,
     ann_date = announcement.date.isoformat()
     # 以磁盘上的批次文件为准做一次对齐，避免 state 丢字段导致重复处理
     archived = set(state.get("archived", [])) | {p.stem for p in ANNOUNCE_DIR.glob("*.json")}
-    # 手动触发（Run workflow）= 立即刷新，即使这一批已归档也重跑一遍
-    refresh = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
 
     if ann_date in archived and not refresh:
         log.info("arXiv 最新公告 %s 已在库中（尚未有更新的一次公告），本轮只做补译与重建", ann_date)

@@ -18,7 +18,13 @@ on:
   push:
     # 改代码/改样式后自动重新部署（机器人用 GITHUB_TOKEN 提交数据不会触发，避免循环）
     branches: [main]
-  workflow_dispatch: {} # 网页上手动触发
+  workflow_dispatch:
+    # 网页上手动触发；cron-job.org 这类外部定时器也走这个事件（不会进 cron 队列）
+    inputs:
+      refresh:
+        description: "强制重新抓取（即使这一批已归档）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write # 提交 data/
