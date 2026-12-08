@@ -1,11 +1,6 @@
 name: gw-daily
 
 on:
-  schedule:
-    # 主触发：cron-job.org 每天 07:00（马德里）调 workflow_dispatch，不进会丢任务的 cron 队列。
-    # 这里只留 1 个"最后兜底"：08:05（冬令）/ 09:05（夏令），仅在主触发当天没成功时才有意义。
-    # 已入库时运行会 1 秒退出，不重复发布。
-    - cron: "5 7 * * 1-5"
   push:
     # 改代码/改样式后自动重新部署（机器人用 GITHUB_TOKEN 提交数据不会触发，避免循环）
     branches: [main]
