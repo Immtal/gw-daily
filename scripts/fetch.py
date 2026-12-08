@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import re
+import time
 import xml.etree.ElementTree as ET
 from collections import Counter
 from dataclasses import dataclass, field
@@ -29,7 +30,7 @@ from common import (
 ATOM = "{http://www.w3.org/2005/Atom}"
 ARXIV_NS = "{http://arxiv.org/schemas/atom}"
 
-LIST_URL = "https://arxiv.org/list/{cat}/new?show=2000"
+LIST_URL = "https://arxiv.org/list/{cat}/new?show=2000&_={ts}"
 API_URL = "https://export.arxiv.org/api/query"
 OAI_URL = "https://oaipmh.arxiv.org/oai"
 
@@ -99,7 +100,7 @@ def parse_listing(html: str, category: str) -> Listing:
 
 
 def fetch_category_listing(category: str) -> Listing:
-    url = LIST_URL.format(cat=category)
+    url = LIST_URL.format(cat=category, ts=int(time.time()))
     resp = http_get(url, timeout=90)
     listing = parse_listing(resp.text, category)
     shown = ", ".join(f"{k}={v[0]}/{v[1]}" for k, v in listing.counts.items())
@@ -304,7 +305,7 @@ def peek_announcement_date() -> date | None:
     用于让每天多次的空转运行只发一个请求就退出。
     """
     try:
-        resp = http_get(LIST_URL.format(cat="gr-qc"), timeout=60)
+        resp = http_get(LIST_URL.format(cat="gr-qc", ts=int(time.time())), timeout=60)
         return parse_listing(resp.text, "gr-qc").announcement_date
     except Exception as exc:
         log.warning("探测公告日期失败：%s", exc)

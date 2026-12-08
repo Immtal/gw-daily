@@ -80,6 +80,34 @@ def persist_translations(papers: list[dict]) -> None:
             write_json(path, data)
 
 
+def wait_for_new_announcement(deadline_min: int = 100, interval: int = 300) -> None:
+    """早上运行时，如果最新公告还是上一批，就原地等它刷新。
+
+    arXiv 的列表页走 CDN，新批次出现的时刻不固定（实测在 06:00–09:00 之间浮动），
+    与其让任务秒退、等第二天，不如在运行里等——数据一出现就立刻处理。
+    """
+    import time as _t
+    now = madrid_now()
+    # 只在早上等；今天的批次已经在库里的，也无需等
+    if not (5 <= now.hour <= 9):
+        return
+    have = archived_dates()
+    if have and max(date.fromisoformat(d) for d in have) >= now.date():
+        return
+    waited = 0
+    while waited < deadline_min * 60:
+        peek = peek_announcement_date()
+        if peek and peek.isoformat() not in archived_dates():
+            if waited:
+                log.info("等待 %d 分钟后，新公告 %s 已出现", waited // 60, peek)
+            return
+        log.info("最新公告仍是 %s，%d 分钟后重试（已等待 %d 分钟）",
+                 peek, interval // 60, waited // 60)
+        _t.sleep(interval)
+        waited += interval
+    log.warning("等待 %d 分钟仍未见新公告，本轮结束", deadline_min)
+
+
 def archived_dates() -> set[str]:
     """已归档的公告日期 = state 记录 ∪ 磁盘上的批次文件。"""
     state = load_state()
@@ -121,6 +149,11 @@ def run(force: bool = False, no_translate: bool = False,
     log.info("开始运行：%s", why)
 
     # 不做"第二天补缺"：每天的结果必须在当天早上拿到，失败就在当天的下一个时段重试
+
+    # 定时/外部触发的早间运行：公告还没刷新就原地等，而不是秒退等明天
+    if (not backfill_date and not force
+            and os.environ.get("GITHUB_EVENT_NAME") in ("schedule", "workflow_dispatch")):
+        wait_for_new_announcement()
 
     # 手动触发时勾了 "refresh" 才强制重抓；外部定时器的 dispatch 不带这个参数，
     # 已归档就快速退出（约 1 秒），不会反复消耗抓取和翻译
