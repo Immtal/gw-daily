@@ -29,6 +29,7 @@ from common import (
 )
 from fetch import (Announcement, fetch_announcement, fetch_metadata, fetch_oai_ids,
                    peek_announcement_date)
+from holidays import is_holiday
 from judge import Judge
 from llm import LLMClient
 
@@ -80,7 +81,7 @@ def persist_translations(papers: list[dict]) -> None:
             write_json(path, data)
 
 
-def wait_for_new_announcement(deadline_min: int = 100, interval: int = 300) -> None:
+def wait_for_new_announcement(deadline_min: int = 95) -> None:
     """早上运行时，如果最新公告还是上一批，就原地等它刷新。
 
     arXiv 的列表页走 CDN，新批次出现的时刻不固定（实测在 06:00–09:00 之间浮动），
@@ -94,17 +95,21 @@ def wait_for_new_announcement(deadline_min: int = 100, interval: int = 300) -> N
     have = archived_dates()
     if have and max(date.fromisoformat(d) for d in have) >= now.date():
         return
+    # 退避轮询：5、10、15、20、20、20 分钟，一共只发 6 次请求
+    schedule = [300, 600, 900, 1200, 1200, 1200]
     waited = 0
-    while waited < deadline_min * 60:
+    for step in schedule:
         peek = peek_announcement_date()
         if peek and peek.isoformat() not in archived_dates():
             if waited:
                 log.info("等待 %d 分钟后，新公告 %s 已出现", waited // 60, peek)
             return
-        log.info("最新公告仍是 %s，%d 分钟后重试（已等待 %d 分钟）",
-                 peek, interval // 60, waited // 60)
-        _t.sleep(interval)
-        waited += interval
+        log.info("最新公告仍是 %s，%d 分钟后再查（已等待 %d 分钟）",
+                 peek, step // 60, waited // 60)
+        _t.sleep(step)
+        waited += step
+        if waited >= deadline_min * 60:
+            break
     log.warning("等待 %d 分钟仍未见新公告，本轮结束", deadline_min)
 
 
@@ -149,6 +154,12 @@ def run(force: bool = False, no_translate: bool = False,
     log.info("开始运行：%s", why)
 
     # 不做"第二天补缺"：每天的结果必须在当天早上拿到，失败就在当天的下一个时段重试
+
+    # arXiv 假日：当天不公告，直接结束，不做任何轮询
+    if not backfill_date and is_holiday(madrid_now().date()):
+        log.info("今天是 arXiv 假日（官方休假日历），今天不会有新公告")
+        build()
+        return 0
 
     # 定时/外部触发的早间运行：公告还没刷新就原地等，而不是秒退等明天
     if (not backfill_date and not force

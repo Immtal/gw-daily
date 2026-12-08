@@ -10,6 +10,7 @@ import re
 import shutil
 from datetime import date, timedelta
 
+from holidays import holiday_set
 from common import (
     ANNOUNCE_DIR,
     SITE_OUT,
@@ -148,10 +149,16 @@ def build() -> dict:
         latest = date.fromisoformat(index_entries[0]["date"])
         today = madrid_now().date()
         day_gap = (today - latest).days
-        if today.weekday() < 5 and 1 <= day_gap <= 4:
+        if today.isoformat() in holiday_set():
             notice = {
                 "date": today.isoformat(),
-                "text": (f"arXiv 今日暂无新公告（节假日或公告顺延），"
+                "text": (f"今天是 arXiv 假日，官方不发布新公告。"
+                         f"最近一次公告为 {latest.isoformat()}。"),
+            }
+        elif today.weekday() < 5 and 1 <= day_gap <= 4:
+            notice = {
+                "date": today.isoformat(),
+                "text": (f"arXiv 今日暂无新公告（公告顺延或尚未发布），"
                          f"最近一次公告为 {latest.isoformat()}。"),
             }
 
