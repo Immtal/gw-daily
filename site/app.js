@@ -141,7 +141,7 @@ function confLabel(p) {
   return ['medium', '中置信'];
 }
 
-function paperHTML(p) {
+function paperHTML(p, i) {
   const authors = p.authors || [];
   const authorText = authors.length > 8
     ? `${authors.slice(0, 8).join(', ')} 等 ${authors.length} 位`
@@ -161,6 +161,7 @@ function paperHTML(p) {
   return `
   <article class="paper">
     <div class="paper-meta">
+      <span class="idx">${i + 1}</span>
       <a class="pid" href="${esc(p.abs_url)}" target="_blank" rel="noopener">arXiv:${esc(p.id)}</a>
       <span class="conf ${confCls}"><span class="dot"></span>${confText}</span>
       ${pending}
