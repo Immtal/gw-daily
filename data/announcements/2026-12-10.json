@@ -28,7 +28,7 @@
   "physics.data-an": "2026-12-10"
  },
  "replacements_count": 133,
- "gw_count": 11,
+ "gw_count": 10,
  "papers": [
   {
    "id": "2612.15317",
@@ -344,85 +344,6 @@
    "abstract_zh": "我们计算了粒子在Kerr黑洞周围沿一般性旋进-过渡- plunging（ITP）轨迹发射的引力波，该轨迹基于一种辐射分布构建，将轨道平均通量分配到每个径向周期上。我们将轨迹锚定在最后一次远心点，并向前演化至视界，向后演化至绝热旋进阶段。这捕捉了偏心轨道过渡期间的动力学细节，例如zoom-whirl现象。波形是在频域中采用Sasaki-Nakamura形式体系下新发展的分部积分方法计算的。借助实现的若干数值算法，单个$(\\ell,m)$模式波形约需30秒。我们的代码以GenericITP.jl公开可用。我们对一个基准性的一般ITP波形进行了详细研究，并扫描了偏心率、倾角、自旋、质量比和轨道相位等参数空间。最后，我们讨论了ITP模型的稳健性及其未来扩展。",
    "translation_status": "ok",
    "translated_at": "2026-12-10T06:02:03Z"
-  },
-  {
-   "id": "2612.15439",
-   "title": "Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream",
-   "abstract": "Imaging searches for faint Milky Way satellites are complicated by the Sagittarius stream, whose old, metal-poor stars resemble satellite populations at similar distances. We report Virgo IV, a diffuse Milky Way satellite coincident with the Sagittarius leading arm, identified and characterized with Legacy Surveys imaging, Gaia astrometry, and DESI spectroscopy. RR Lyrae stars place it at 56.0 +/- 3.9 kpc, near the Sagittarius stream's distance in this region. It has M_V = -3.8 +/- 0.5, a circularized half-light radius of 149 (+25/-21) pc, and a mean surface brightness within this radius of mu_V = 30.6 +/- 0.5 mag/arcsec^2. Stars selected by their DESI velocities and Gaia proper motions, without using their positions, coincide with the photometric overdensity. Their systemic velocity, 162.2 (+1.9/-1.5) km/s, is 97 km/s above the median of nearby Sagittarius stream stars; together with the proper motion, it implies counter-rotation relative to Sagittarius, strongly disfavoring a Sagittarius-debris origin. The seven member giants have mean [Fe/H] = -2.2 +/- 0.3 and an intrinsic metallicity spread of 0.78 dex. The data favor a nonzero velocity dispersion at 2.5 sigma, with sigma_v = 3.7 (+2.2/-1.5) km/s, consistent with dwarf galaxies of similar luminosity and size. If the system is in dynamical equilibrium, this dispersion implies a mass-to-light ratio within the half-light radius of order 10^3 M_sun/L_sun, indicating a dark-matter-dominated galaxy. Its large size, low surface brightness, kinematics, and metallicities together identify Virgo IV as a dwarf galaxy rather than a star cluster. Multi-epoch spectroscopy of more giants can refine the velocity dispersion, test for binaries, and constrain the metallicity spread; deeper imaging can test whether tides produced its diffuse structure.",
-   "authors": [
-    "R. H. Wechsler",
-    "C. Aganze",
-    "A. Chiti",
-    "S. E. Koposov",
-    "T. S. Li",
-    "G. E. Medina",
-    "N. R. Sandford",
-    "J. Aguilar",
-    "S. Ahlen",
-    "F. Beutler",
-    "D. Bianchi",
-    "D. Brooks",
-    "A. Carnero Rosell",
-    "T. Claybaugh",
-    "A. P. Cooper",
-    "A. Cuceu",
-    "A. de la Macorra",
-    "P. Doel",
-    "A. Font-Ribera",
-    "J. E. Forero-Romero",
-    "E. Gaztañaga",
-    "Satya {Gontcho A Gontcho}",
-    "G. Gutierrez",
-    "M. Ishak",
-    "R. Kehoe",
-    "A. Kremin",
-    "O. Lahav",
-    "M. Landriau",
-    "L. Le Guillou",
-    "A. Meisner",
-    "R. Miquel",
-    "J. Moustakas",
-    "E. Paillas",
-    "W. J. Percival",
-    "F. Prada",
-    "I. Pérez-Ràfols",
-    "C. Ravoux",
-    "G. Rossi",
-    "R. Ruggeri",
-    "L. Samushia",
-    "E. Sanchez",
-    "C. Saulder",
-    "D. Schlegel",
-    "J. Silber",
-    "M. Siudek",
-    "G. Tarlé",
-    "B. A. Weaver",
-    "H. Zou"
-   ],
-   "categories": [
-    "astro-ph.GA"
-   ],
-   "primary_category": "astro-ph.GA",
-   "comment": "27 pages, 7 figures, 4 tables; machine-readable tables in the ancillary files",
-   "submitted": "2026-12-09T18:34:41Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.15439v1",
-   "abs_url": "https://arxiv.org/abs/2612.15439",
-   "announcement_date": "2026-12-10",
-   "listing_categories": [
-    "astro-ph.GA"
-   ],
-   "gw_score": 35.0,
-   "gw_confidence": "high",
-   "gw_evidence": [
-    "Virgo"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "对暗弱银河系卫星的成像搜寻因人马座星流而变得复杂，该星流中古老的贫金属恒星与相似距离上的卫星种群颇为相似。我们报告了Virgo IV，这是一个与人马座前导臂位置重合的弥散银河系卫星，利用Legacy Surveys成像、Gaia天体测量和DESI光谱对其进行了识别与表征。RR Lyrae变星将其定位于56.0 +/- 3.9 kpc，接近人马座星流在该区域的距离。其M_V = -3.8 +/- 0.5，圆化半光半径为149 (+25/-21) pc，该半径内的平均表面亮度为mu_V = 30.6 +/- 0.5 mag/arcsec^2。依据DESI视速度和Gaia自行（而不使用其位置）筛选出的恒星与测光过密度区重合。其系统速度为162.2 (+1.9/-1.5) km/s，比附近人马座星流恒星的中值高97 km/s；结合自行，这意味着相对于人马座逆向旋转，强烈不支持其起源于人马座碎片的解释。七颗成员巨星的平均[Fe/H] = -2.2 +/- 0.3，本征金属丰度弥散为0.78 dex。数据以2.5 sigma的显著性支持非零速度弥散，sigma_v = 3.7 (+2.2/-1.5) km/s，与相似光度和大小的矮星系一致。若该系统处于动力学平衡，该速度弥散意味着半光半径内的质光比约为10^3 M_sun/L_sun量级，表明这是一个暗物质主导的星系。其较大的尺寸、低表面亮度、运动学和金属丰度共同表明Virgo IV是矮星系而非星团。对更多巨星进行多历元光谱观测可以改进速度弥散测量、检验双星并约束金属丰度弥散；更深的成像可以检验潮汐作用是否造就了其弥散结构。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-10T06:02:06Z"
   },
   {
    "id": "2612.14157",
@@ -1401,6 +1322,11 @@
    "id": "2612.15122",
    "title": "Between-system dependencies: the block level of higher-order interactions in network physiology",
    "score": 0.0
+  },
+  {
+   "id": "2612.15439",
+   "title": "Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream",
+   "score": 35.0
   }
  ]
 }
