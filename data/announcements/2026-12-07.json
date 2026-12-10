@@ -28,7 +28,7 @@
   "physics.data-an": "2026-12-07"
  },
  "replacements_count": 106,
- "gw_count": 16,
+ "gw_count": 15,
  "papers": [
   {
    "id": "2612.06852",
@@ -627,47 +627,6 @@
    "abstract_zh": "引力波星震学通过相对论性恒星的脉动谱为其内部结构提供了独特的探测手段。特别地，相对论性恒星的某些区域可能以固相存在，例如中子星壳层或内部的晶态夸克物质。致密星中的固态物质即使在平衡态下也可包含剪切应力，然而相对论性振荡计算几乎总是假设无剪切背景。我们建立了一个框架，用于研究具有背景剪切及由此产生的压强各向异性的恒星中的极性微扰。采用准胡克定律状态方程，我们在广义相对论中推导了物质位移、应力微扰和度规微扰的耦合方程。将该框架应用于由晶态夸克物质组成的恒星，我们追踪了剪切与无剪切弹性位形之间的基频模（f-模）、压强模（p-模）和剪切模（s-模）。背景剪切改变了密度分布和恒星质量，但其对频率偏移的影响强烈依赖于模式。在中等背景剪切下，尽管平均密度增加，f-模及邻近的s-模相对于其无剪切对应物仍可向相反方向偏移。增大晶态配对能隙也会增大f-模频率，同时使较高阶s-模的间距产生近似线性的增大。这些结果表明背景剪切如何通过改变平衡结构和弹性响应来塑造致密星的振荡谱。",
    "translation_status": "ok",
    "translated_at": "2026-12-07T10:44:42Z"
-  },
-  {
-   "id": "2612.06919",
-   "title": "A census of globular clusters in nearby early-type galaxies based on Hubble ACS/WFC observations",
-   "abstract": "We present a homogeneous analysis of globular cluster (GC) systems in 45 nearby early-type galaxies observed with HST ACS/WFC, supplemented by reference galaxy samples from the ACS Virgo and Fornax Cluster Surveys. A multi-parameter selection pipeline, incorporating magnitude, ellipticity, color, concentration index, and half-light radius measurements from ISHAPE, yields a clean and internally consistent GC sample. Composite color distributions reveal clear bimodality in luminous galaxies, while fainter systems show weaker bimodality or nearly unimodal distributions. The $(g-z)$ color of the red GC subpopulation strongly correlates with host galaxy luminosity, whereas the blue subpopulation exhibits a weaker dependence. Shell galaxies display systematically lower red GC fractions and less pronounced color bimodality than galaxies of comparable luminosity. After correcting for distance-dependent resolution effects, we confirm a global correlation between GC size and host galaxy luminosity. By fitting Sérsic models to projected GC number-density profiles, we find that GC system effective radii scale approximately with those of their host galaxies, with a median ratio of $R_{\\mathrm{e,GC}} \\sim 2.9 R_{\\mathrm{e,*}}$. The relation between GC number and halo mass is broadly consistent with previous studies, while the relation between GC system size and halo mass is generally consistent with predictions from cosmological simulations. These results provide a robust framework for future wide-field space-based surveys.",
-   "authors": [
-    "Qimin Zhang",
-    "Chengze Liu",
-    "Wenting Wang",
-    "Kaixiang Wang",
-    "Oleg Y. Gnedin",
-    "Hao Tian",
-    "Eric W. Peng",
-    "Patrick Côté",
-    "Laura Ferrarese",
-    "Sungsoon Lim"
-   ],
-   "categories": [
-    "astro-ph.GA"
-   ],
-   "primary_category": "astro-ph.GA",
-   "comment": "29 pages, 18 figures. Accepted for publication in The Astrophysical Journal",
-   "submitted": "2026-12-04T06:03:00Z",
-   "version": "1",
-   "pdf_url": "https://arxiv.org/pdf/2612.06919v1",
-   "abs_url": "https://arxiv.org/abs/2612.06919",
-   "announcement_date": "2026-12-07",
-   "listing_categories": [
-    "astro-ph.GA"
-   ],
-   "gw_score": 7.0,
-   "gw_confidence": "medium",
-   "gw_evidence": [
-    "Virgo"
-   ],
-   "gw_negative_evidence": [],
-   "judge_mode": "rule",
-   "judge_note": null,
-   "abstract_zh": "我们对45个邻近早型星系中的球状星团（globular cluster, GC）系统进行了均匀分析，这些星系由HST ACS/WFC观测，并辅以ACS Virgo和Fornax Cluster Surveys的参考星系样本。一个多参数筛选流程结合了来自ISHAPE的星等、椭率、颜色、集中度和半光半径测量，产生了一个干净且内部一致的GC样本。复合颜色分布在明亮星系中显示出明显的双峰性，而较暗系统则表现出较弱的双峰性或近乎单峰分布。红色GC亚群的颜色$(g-z)$与宿主星系光度强相关，而蓝色亚群则表现出较弱的依赖性。壳层星系相比同等光度的星系，系统性地显示出较低的红色GC比例和较不明显的颜色双峰性。在校正距离相关的分辨率效应后，我们确认了GC大小与宿主星系光度之间的全局相关性。通过对投影GC数密度剖面拟合Sérsic模型，我们发现GC系统的有效半径大致随其宿主星系的有效半径成比例缩放，中位比值为$R_{\\mathrm{e,GC}} \\sim 2.9 R_{\\mathrm{e,*}}$。GC数量与晕质量之间的关系与先前研究大致一致，而GC系统大小与晕质量之间的关系则与宇宙学模拟的预测总体一致。这些结果为未来的宽场空间巡天提供了稳健的框架。",
-   "translation_status": "ok",
-   "translated_at": "2026-12-07T10:44:44Z"
   }
  ],
  "excluded": [
@@ -1595,6 +1554,11 @@
    "id": "2612.07589",
    "title": "Methodological choices and error modeling in triple collocation validation of significant wave height: Application to satellite altimeters, in situ data, and the NORA3 hindcast",
    "score": 0.0
+  },
+  {
+   "id": "2612.06919",
+   "title": "A census of globular clusters in nearby early-type galaxies based on Hubble ACS/WFC observations",
+   "score": 7.0
   }
  ]
 }

@@ -18,8 +18,9 @@
   },
   {
    "tag": "Virgo",
-   "w": 7,
-   "re": "\\bvirgo\\b"
+   "w": 4,
+   "re": "\\bvirgo\\b",
+   "note": "与 LIGO/KAGRA 同时出现时才有意义；单独出现多为 Virgo 星系团/矮星系"
   },
   {
    "tag": "KAGRA",
