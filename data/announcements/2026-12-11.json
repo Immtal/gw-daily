@@ -1,0 +1,1733 @@
+{
+ "announcement_date": "2026-12-11",
+ "fetched_at": "2026-12-11T06:02:30Z",
+ "source": "/list/*/new",
+ "total_new": 248,
+ "categories_scanned": [
+  "astro-ph.CO",
+  "astro-ph.GA",
+  "astro-ph.HE",
+  "astro-ph.IM",
+  "astro-ph.SR",
+  "gr-qc",
+  "hep-ph",
+  "hep-th",
+  "physics.data-an",
+  "physics.ins-det"
+ ],
+ "per_category_date": {
+  "gr-qc": "2026-12-11",
+  "astro-ph.HE": "2026-12-11",
+  "astro-ph.CO": "2026-12-11",
+  "astro-ph.IM": "2026-12-11",
+  "astro-ph.SR": "2026-12-11",
+  "astro-ph.GA": "2026-12-11",
+  "hep-ph": "2026-12-11",
+  "hep-th": "2026-12-11",
+  "physics.ins-det": "2026-12-11",
+  "physics.data-an": "2026-12-11"
+ },
+ "replacements_count": 116,
+ "gw_count": 14,
+ "papers": [
+  {
+   "id": "2612.16093",
+   "title": "Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal",
+   "abstract": "We present updated constraints on inflationary gravitational waves (IGWs), parameterized by the tensor-to-scalar ratio $r$ and the tensor spectral tilt $n_{\\rm t}$, using the latest cosmic microwave background (CMB) data from Planck, ACT, BICEP/Keck, and SPT. We find 95% confidence limits of $-1.1 < n_{\\rm t} < 1.5$ and $r < 0.033$, providing the tightest CMB-only constraint on $n_{\\rm t}$ to date. The upper limit on the tensor spectral tilt tightens significantly when data from LIGO-Virgo-KAGRA (LVK) are added, yielding $-1.24 < n_{\\rm t} < 0.39$, an improvement over previous CMB+LVK constraints. We find that the Big Bang nucleosynthesis bound on the total IGW energy density gives a comparable upper limit, as tight as $n_{\\rm t} < 0.40$. We also test whether the gravitational-wave background observed by pulsar timing arrays can be explained by a power-law primordial tensor spectrum. Combining the CMB, LVK, and NANOGrav data, we find that IGWs contribute less than 0.021% of the NANOGrav signal at 95% confidence. We discuss our constraints in light of different inflationary models.",
+   "authors": [
+    "Alexandra Nemtinova",
+    "Santiago Agüí Salcedo",
+    "Christian L. Reichardt",
+    "Jessica A. Zebrowski"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "primary_category": "astro-ph.CO",
+   "comment": "21 pages, 2 figures, 2 tables. Prepared for submission to JCAP",
+   "submitted": "2026-12-10T04:27:21Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16093v1",
+   "abs_url": "https://arxiv.org/abs/2612.16093",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "gw_score": 115.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波",
+    "LIGO",
+    "Virgo",
+    "KAGRA",
+    "LVK",
+    "脉冲星计时阵"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "我们给出了对暴胀引力波（inflationary gravitational waves, IGWs）的更新约束，以张量-标量比 $r$ 和张量谱倾斜 $n_{\\rm t}$ 为参数，使用了来自 Planck、ACT、BICEP/Keck 和 SPT 的最新宇宙微波背景（cosmic microwave background, CMB）数据。我们得到 95% 置信水平的限制为 $-1.1 < n_{\\rm t} < 1.5$ 和 $r < 0.033$，这是迄今为止仅用 CMB 对 $n_{\\rm t}$ 给出的最严格约束。当加入 LIGO-Virgo-KAGRA（LVK）的数据后，张量谱倾斜的上限显著收紧，给出 $-1.24 < n_{\\rm t} < 0.39$，较之前的 CMB+LVK 约束有所改进。我们发现，大爆炸核合成（Big Bang nucleosynthesis）对总 IGW 能量密度的限制给出了可比的上限，其严格程度可达 $n_{\\rm t} < 0.40$。我们还检验了脉冲星计时阵列（pulsar timing arrays）观测到的引力波背景能否由幂律原初张量谱解释。结合 CMB、LVK 和 NANOGrav 数据，我们发现 IGWs 在 95% 置信水平下对 NANOGrav 信号的贡献小于 0.021%。我们结合不同的暴胀模型讨论了我们的约束。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:03Z"
+  },
+  {
+   "id": "2612.15656",
+   "title": "New forecasts for ultra-light superradiant clouds from atomic interferometers, LISA and 3G gravitational wave detectors",
+   "abstract": "Ultralight scalar and vector bosons can form superradiant clouds around spinning black holes, producing gravitational waves that probe their existence independently of their dark-matter abundance. We present the first unified population study of both stochastic and individually resolvable signals from these fields across stellar-mass, intermediate-mass and supermassive black holes. A central new ingredient is an intermediate-mass black-hole (IMBH) population formed through runaway stellar collisions in dense clusters, with formation probabilities and remnant masses calibrated to numerical simulations. Following cloud growth and GW depletion, we construct peak-integrated sensitivity curves and resolvable-source forecasts for two atomic interferometer proposals (AI-km and AEDGE), LISA, LIGO--Virgo--KAGRA and a third-generation benchmark for ground-based laser interferometers, spanning boson masses $m_b\\sim10^{-17}$--$10^{-12}\\,\\mathrm{eV}/c^2$. For our central population model, IMBH clouds produce a detectable vector background in the decihertz band, where the scalar background is less accessible, and dominate third-generation resolvable-source forecasts at boson masses of a few $10^{-14}\\,\\mathrm{eV}/c^2$. Ideal coherent LISA and AEDGE forecasts reach order $10^4$ clouds above the isolated-source sensitivity threshold for both fields. Complementary distance-reach maps across black-hole mass and spin characterize individual-source sensitivity for newly saturated clouds, supplemented by illustrative age-dependent SNR benchmarks for the proposed IMBH in $ω$ Centauri. Our results establish the importance of IMBH populations and of atomic interferometers in connecting superradiance searches across gravitational-wave frequency bands and linking ultralight-particle physics to black-hole formation.",
+   "authors": [
+    "Diego Blas",
+    "Dhruv-Pathak Govardhan",
+    "Christopher McCabe"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "primary_category": "hep-ph",
+   "comment": "25 pages, 13 figures",
+   "submitted": "2026-12-09T19:00:04Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.15656v1",
+   "abs_url": "https://arxiv.org/abs/2612.15656",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "hep-ph"
+   ],
+   "gw_score": 112.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波",
+    "LISA",
+    "LIGO",
+    "Virgo",
+    "KAGRA"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "超轻标量和矢量玻色子可在旋转黑洞周围形成超辐射云，产生引力波，从而独立于其暗物质丰度探测其存在。我们首次对来自这些场、跨越恒星级质量、中等质量和超大质量黑洞的随机信号与可单独分辨信号进行了统一的族群研究。一个核心的新要素是通过致密星团中的失控恒星碰撞形成的中等质量黑洞（IMBH）族群，其形成概率和遗迹质量依据数值模拟进行了校准。在考虑云的增长和引力波耗散之后，我们为两个原子干涉仪方案（AI-km 和 AEDGE）、LISA、LIGO--Virgo--KAGRA 以及地面激光干涉仪的第三代基准构建了峰值积分灵敏度曲线和可分辨源预测，覆盖玻色子质量 $m_b\\sim10^{-17}$--$10^{-12}\\,\\mathrm{eV}/c^2$。对于我们的中心族群模型，IMBH 云在分赫兹频段产生可探测的矢量背景，而标量背景在该频段较难触及，并且在玻色子质量为几个 $10^{-14}\\,\\mathrm{eV}/c^2$ 时主导第三代可分辨源预测。理想的相干 LISA 和 AEDGE 预测在两种场下均达到约 $10^4$ 个云超过孤立源灵敏度阈值。跨黑洞质量和自旋的互补距离可达图刻画了新饱和云的单源灵敏度，并辅以针对 $ω$ Centauri 中拟议 IMBH 的示例性年龄相关 SNR 基准。我们的结果确立了 IMBH 族群和原子干涉仪在连接跨引力波频段的超辐射搜寻以及将超轻粒子物理与黑洞形成联系起来方面的重要性。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:06Z"
+  },
+  {
+   "id": "2612.16870",
+   "title": "Joint multi-messenger inference of double white dwarfs with LISA",
+   "abstract": "Double white dwarfs are persistent multi-messenger sources, emitting millihertz gravitational waves (GWs) detectable by the Laser Interferometer Space Antenna (LISA), while their light curves can show eclipses and out-of-eclipse modulations. Both signals share a common orbital clock, yet they have been analyzed separately. We investigate how the two messengers complement each other in constraining binary properties. We present a joint Bayesian framework that models both signals using a single set of physical parameters and a shared, evolving orbital phase. We apply it to simulated observations of four known binaries with different photometric signatures and GW signal-to-noise ratios. Joint inference improves constraints on chirp mass and distance for all four binaries, with a gain that depends on photometric baseline and signatures. With one year of photometry, the joint analysis measures the chirp mass of the totally eclipsing system to $0.2\\,\\%$, a factor of $2.4$ more precise than an independent combination of the two messengers, owing to their shared orbital clock. For the non-eclipsing binary, neither messenger constrains the chirp mass, inclination, and distance. Only joint inference does, up to three times tighter than either alone. For an eclipsing source below LISA's detection threshold, joint inference reduces chirp-mass uncertainty from $10$ to $6\\,\\%$, suggesting that electromagnetic counterparts could enable parameter estimation for sub-threshold binaries. For a binary with two hot components, the GW distance breaks the temperature-distance degeneracy of single-band photometry without mass-radius relations, constraining the distance to $1.6\\,\\%$ and the temperatures to $5$--$6\\,\\%$. Our framework shows how photometric strategy shapes joint precision and guides LISA follow-up, highlighting the value of combining GW and electromagnetic data to characterize compact binaries.",
+   "authors": [
+    "Nina Kunert",
+    "Alexander W. Criswell",
+    "Astrid Lamberts",
+    "Alice Perego"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "22 pages, 12 figures",
+   "submitted": "2026-12-10T14:54:07Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16870v1",
+   "abs_url": "https://arxiv.org/abs/2612.16870",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "gw_score": 109.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "LISA",
+    "多信使",
+    "引力波",
+    "啁啾质量",
+    "毫赫兹"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "双白矮星是持续的多信使源，发射可由激光干涉空间天线（LISA）探测的毫赫兹引力波（GW），同时其光变曲线可显示食变和食外调制。两种信号共享共同的轨道时钟，然而此前一直被分别分析。我们研究这两种信使如何在约束双星性质方面相互补充。我们提出一个联合贝叶斯框架，使用单一物理参数集和共享的、演化的轨道相位对两种信号建模。我们将其应用于四个已知双星的模拟观测，这些双星具有不同的测光特征和GW信噪比。联合推断改善了全部四个双星的啁啾质量和距离的约束，增益取决于测光基线和特征。凭借一年的测光数据，联合分析将全食系统的啁啾质量测量至$0.2\\,\\%$，比两种信使的独立组合精确$2.4$倍，这归因于它们共享的轨道时钟。对于非食双星，两种信使均无法约束啁啾质量、倾角和距离。只有联合推断能够做到，且比任一单独分析紧至三倍。对于低于LISA探测阈值的食变源，联合推断将啁啾质量不确定度从$10$降至$6\\,\\%$，表明电磁对应体可使亚阈值双星的参数估计成为可能。对于具有两个热组分的双星，GW距离打破了单波段测光在无质量-半径关系下的温度-距离简并，将距离约束至$1.6\\,\\%$，温度约束至$5$--$6\\,\\%$。我们的框架展示了测光策略如何塑造联合精度并指导LISA后续观测，突显了结合GW和电磁数据以表征致密双星的价值。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:09Z"
+  },
+  {
+   "id": "2612.17280",
+   "title": "Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty",
+   "abstract": "We present Fisher matrix forecasts for DECIGO parameter reconstruction of stochastic gravitational wave backgrounds from first-order phase transitions, scalar-induced gravitational waves, and cosmic strings. For each source, we compare instrument-only forecasts with forecasts that include a binary-neutron-star foreground and its correlated contribution to the cross-correlation variance, and we separately assess the effects that arise from marginalizing over the foreground's local merger rate density $R_0$. This decomposition allows us to isolate the loss of sensitivity caused by the foreground's presence from the additional degradation in parameter precision that arises when its normalization is unknown and must be jointly fitted. Across all benchmarks normalized to a signal-to-noise ratio of $ρ=10$ in the absence of any foreground, including the binary-neutron-star foreground reduces the signal-to-noise ratio substantially. The penalty from marginalizing over $R_0$ is however strongly source-dependent. These results show that comparable detection significance need not imply comparable parameter precision, as the impact of the foreground uncertainty on source reconstruction depends strongly on spectral morphology and characteristic frequency, and must therefore be assessed on a source-by-source basis.",
+   "authors": [
+    "Diego Rios",
+    "William H. Kinney"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "",
+   "submitted": "2026-12-10T18:45:40Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.17280v1",
+   "abs_url": "https://arxiv.org/abs/2612.17280",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "gw_score": 101.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波",
+    "DECIGO",
+    "并合",
+    "标量诱导",
+    "并合率"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "我们给出DECIGO对来自一阶相变、标量诱导引力波和宇宙弦的随机引力波背景进行参数重建的Fisher矩阵预测。对于每种源，我们将仅考虑仪器的预测与包含双中子星前景及其对互相关方差相关贡献的预测进行比较，并分别评估对前景的局部并合率密度$R_0$进行边缘化所产生的影响。这种分解使我们能够将前景存在所造成的灵敏度损失，与其归一化未知且必须联合拟合时所产生的参数精度额外退化区分开来。在所有在无任何前景情况下归一化至信噪比$ρ=10$的基准中，包含双中子星前景都会显著降低信噪比。然而，对$R_0$进行边缘化所带来的惩罚强烈依赖于源。这些结果表明，可比的探测显著性并不必然意味着可比的参数精度，因为前景不确定性对源重建的影响强烈依赖于频谱形态和特征频率，因此必须逐源进行评估。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:11Z"
+  },
+  {
+   "id": "2612.16611",
+   "title": "Off by a mile? Identifying lensed gravitational waves from binary black holes in supermassive black hole disks by redshift mismatch",
+   "abstract": "Localisation of lensed gravitational waves with multi-messenger lens reconstruction can identify binary black holes formed at the centres of their host galaxies. We show that for a gravitational wave event localised to the centre of their host galaxies, we can identify binaries formed in supermassive black hole disks using the relativistic and gravitational redshift caused by proximity to the central black hole. Thus for lensed binary black holes localised to galactic centres, the luminosity distance information of a gravitational-wave event can determine the formation channel of binaries formed in migration traps up to $r \\sim O(100)R_S$ independently of population synthesis models. Next-generation detectors will allow us to identify lensed binary black hole mergers close to central supermassive black holes, and thus disentangle formation channels through direct localisation.",
+   "authors": [
+    "Laura Uronen",
+    "Justin Janquart",
+    "Otto Hannuksela"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "primary_category": "astro-ph.HE",
+   "comment": "2 figures, 5 pages",
+   "submitted": "2026-12-10T12:01:16Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16611v1",
+   "abs_url": "https://arxiv.org/abs/2612.16611",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "gw_score": 70.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波",
+    "多信使",
+    "并合"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "多信使透镜重建对透镜化引力波的定位能够识别在其宿主星系中心形成的双黑洞。我们表明，对于定位到宿主星系中心的引力波事件，我们可以利用靠近中心黑洞所引起的相对论红移和引力红移，识别在超大质量黑洞盘中形成的双星。因此，对于定位到星系中心的透镜化双黑洞，引力波事件的光度距离信息能够确定在迁移陷阱中形成的双星的形成通道，直至 $r \\sim O(100)R_S$，且不依赖于族群合成模型。下一代探测器将使我们能够识别靠近中心超大质量黑洞的透镜化双黑洞并合，从而通过直接定位来区分形成通道。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:12Z"
+  },
+  {
+   "id": "2612.16172",
+   "title": "Extending Pretrained Gravitational-Wave Inference to Higher-Dimensional Parameter Spaces",
+   "abstract": "Neural posterior estimation (NPE) enables rapid gravitational-wave inference, but extending pretrained models to additional physical parameters typically requires retraining. We introduce a physics-gated low-rank adaptation method that extends a pretrained DINGO model from $D$ to $(D+1)$ dimensions while keeping the original network frozen. With less than $0.05\\%$ of the original model's parameters trainable, the method constructs a joint posterior over the original and additional parameters. We test the method on two beyond-general-relativity waveform extensions: a theory-independent $-1\\mathrm{PN}$ phase deformation and modified dispersion. We validate the method using simulated injections and public O4 gravitational-wave events. This approach efficiently extends NPE models to new physical parameters and marks a practical step toward a foundation-model paradigm for gravitational-wave inference.",
+   "authors": [
+    "Qianyun Yun",
+    "Wenbiao Han",
+    "Haiguang Xu"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "",
+   "submitted": "2026-12-10T05:54:36Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16172v1",
+   "abs_url": "https://arxiv.org/abs/2612.16172",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "gw_score": 60.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "神经后验估计（Neural Posterior Estimation, NPE）能够实现快速引力波推断，但将预训练模型扩展到额外的物理参数通常需要重新训练。我们提出一种物理门控低秩自适应方法，可将预训练的 DINGO 模型从 $D$ 维扩展到 $(D+1)$ 维，同时保持原始网络冻结。该方法仅有不到 $0.05\\%$ 的原始模型参数可训练，即可构建原始参数与新增参数的联合后验。我们在两种超越广义相对论的波形扩展上测试了该方法：一种是与理论无关的 $-1\\mathrm{PN}$ 相位形变，另一种是修改色散关系。我们利用模拟注入和公开的 O4 引力波事件对该方法进行了验证。该方法能够高效地将 NPE 模型扩展到新的物理参数，标志着迈向引力波推断基础模型范式的一个实用步骤。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:14Z"
+  },
+  {
+   "id": "2612.16390",
+   "title": "Gravitational-Wave Signatures of Cosmic Strings Falling into Black Holes",
+   "abstract": "Cosmic strings --- hypothetical one-dimensional topological defects formed in the early universe --- are yet to be observed, with multiple detection methods such as particle radiation, gravitational waves and lensing being proposed. Here we present a novel framework to search for cosmic strings by modelling them as perturbations within non-rotating black hole spacetime, focusing on their imprint on the resulting gravitational wave emission. We demonstrate that strings falling into stellar mass black holes can produce signals within the sensitivity range of current detectors, with signal-to-noise ratio exceeding 8 for certain representative black holes. For motion confined to the equatorial plane, we find that the cross polarization vanishes, while the plus polarization carries a characteristic dependence on the string tension and the black hole mass and distance. Our results establish black hole-cosmic string interactions as a potential new channel for probing cosmic strings through gravitational-wave observations.",
+   "authors": [
+    "Ishan Swamy",
+    "Deobrat Singh"
+   ],
+   "categories": [
+    "hep-th",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "primary_category": "hep-th",
+   "comment": "",
+   "submitted": "2026-12-10T09:12:30Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16390v1",
+   "abs_url": "https://arxiv.org/abs/2612.16390",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "gw_score": 60.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "宇宙弦——早期宇宙中形成的假想一维拓扑缺陷——尚未被观测到，人们已提出粒子辐射、引力波和透镜效应等多种探测方法。本文提出一种新的框架来搜寻宇宙弦，将其建模为非旋转黑洞时空中的微扰，重点关注其对所产生的引力波辐射的印记。我们证明，落入恒星级黑洞的宇宙弦可以产生处于当前探测器灵敏度范围内的信号，对于某些代表性黑洞，信噪比超过8。对于限制在赤道平面内的运动，我们发现交叉偏振消失，而加偏振则带有对弦张力以及黑洞质量和距离的特征依赖。我们的结果确立了黑洞-宇宙弦相互作用作为通过引力波观测探测宇宙弦的潜在新通道。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:16Z"
+  },
+  {
+   "id": "2612.16940",
+   "title": "Fractional Fourier Dechirp Filtering for Gravitational-Wave Transients",
+   "abstract": "For a compact-binary candidate, reconstruction without a prescribed waveform template can provide a complementary check of the morphology inferred from the same detector strain. We investigate when correcting for frequency drift within analysis windows improves the recovery of the time-domain waveform from noisy strain. We present the FrFT Dechirp Filter (FDF) for single-detector reconstruction. FDF estimates the local chirp rate by minimizing Rényi entropy over fractional Fourier transform orders. The estimated rate defines a unitary dechirp transform within each analysis window. Reference-noise statistics guide sparse coefficient selection and event identification, and weighted overlap-add synthesis combines the inverse transforms into a waveform. In controlled binary black hole (BBH) injections at a signal-to-noise ratio (SNR) of 20 and a window length of 1024 samples, FDF improves the reconstruction overlap over its zero-chirp-rate Fourier limit in all six tested combinations of two masses and three independent noise pairs. For the $40+40\\,M_\\odot$ injections in this comparison, the two methods cover nearly all the injected energy and FDF reduces the normalized waveform error in all three noise pairs. The relative gain across window lengths varies with the noise pair. In separate Monte Carlo injection experiments with fixed reference noise, at SNR 30 the mean overlap increases from 0.918 to 0.932 for BBH signals and from 0.169 to 0.310 for binary neutron star (BNS) signals. Injections into LIGO off-source noise and reconstructions of GW150914, GW241011\\_233834, and GW170817 illustrate the method on detector data. For GW170817, the instantaneous-frequency estimates follow portions of the inspiral track, with gaps in the time-domain reconstruction.",
+   "authors": [
+    "Zhaoren Zhou",
+    "He Wang"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "26 pages, 19 figures, 3 tables",
+   "submitted": "2026-12-10T15:37:16Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16940v1",
+   "abs_url": "https://arxiv.org/abs/2612.16940",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "gw_score": 54.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波",
+    "LIGO",
+    "旋近",
+    "并合"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "对于致密双星候选体，不依赖预设波形模板的重建可以为从同一探测器应变推断出的形态提供补充检验。我们研究了在分析窗口内校正频率漂移何时能改善从含噪应变中恢复时域波形。我们提出了用于单探测器重建的FrFT去啁啾滤波器（FrFT Dechirp Filter, FDF）。FDF通过最小化分数阶傅里叶变换阶数上的Rényi熵来估计局部啁啾率。估计出的啁啾率定义了每个分析窗口内的酉去啁啾变换。参考噪声统计量指导稀疏系数选择与事件识别，加权重叠相加合成将逆变换组合为波形。在信噪比（signal-to-noise ratio, SNR）为20、窗口长度为1024个采样点的受控双黑洞（binary black hole, BBH）注入中，FDF在两种质量和三组独立噪声对的所有六种测试组合中，均较其零啁啾率傅里叶极限改善了重建重叠度。对于该比较中的$40+40\\,M_\\odot$注入，两种方法覆盖了几乎全部注入能量，且FDF在三组噪声对中均降低了归一化波形误差。不同窗口长度下的相对增益随噪声对而变化。在固定参考噪声的独立蒙特卡洛注入实验中，SNR为30时，BBH信号的平均重叠度从0.918增至0.932，双中子星（binary neutron star, BNS）信号的平均重叠度从0.169增至0.310。注入LIGO离源噪声以及对GW150914、GW241011\\_233834和GW170817的重建展示了该方法在探测器数据上的应用。对于GW170817，瞬时频率估计跟随了inspiral轨迹的部分区段，时域重建中存在间隙。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:18Z"
+  },
+  {
+   "id": "2612.17015",
+   "title": "A Spherical Mössbauer Scheme for Proper Acceleration and Gravitational Wave",
+   "abstract": "We consider a static Mössbauer detector scheme with a spherical layout in the absence of a constant background gravity field. On-resonance detectors can respond to effective metric perturbations such as the system's own acceleration and passing-by gravitational waves. Photon frequency shift due to proper accelerations of the apparatus and incident gravitational waves are calculated. The spherical geometry makes the frequency shifts accessible as a specific spatial absorption pattern. We make an assessment of the setup's relative sensitivity to accelerations and GWs, and show that the signal patterns are distinguishable between proper linear acceleration, on/off-axis rotation and gravitational plane wave scenarios.",
+   "authors": [
+    "Yanshiqi Wang",
+    "Yugen Lin",
+    "Yu Gao",
+    "Huaqiao Zhang"
+   ],
+   "categories": [
+    "gr-qc",
+    "hep-ph"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "11 pages, 2 figures",
+   "submitted": "2026-12-10T16:12:33Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.17015v1",
+   "abs_url": "https://arxiv.org/abs/2612.17015",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "hep-ph"
+   ],
+   "gw_score": 50.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "我们考虑一种在无恒定背景引力场情况下采用球形布局的静态穆斯堡尔（Mössbauer）探测器方案。共振探测器能够响应有效度规扰动，例如系统自身的加速度以及经过的引力波。我们计算了由装置固有加速度和入射引力波引起的光子频率偏移。球形几何结构使得频率偏移表现为特定的空间吸收图样。我们评估了该装置对加速度和引力波的相对灵敏度，并表明在固有线性加速度、轴上/离轴旋转以及引力平面波情形之间，信号图样是可区分的。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:20Z"
+  },
+  {
+   "id": "2612.15885",
+   "title": "A Correction to Gravitational Radiation from Cosmic String Cusps: Mover Geometries and the Coincident-Ribbon Regime",
+   "abstract": "We calculate the power spectra, $P_n$, of the Vachaspati-Vilenkin class of cosmic string loops analytically and numerically. We find that the canonical scaling law for cusps, $P_n \\propto n^{-4/3}$, does not hold for all values of the loop angle parameter, $φ$, specifically at the endpoints where $φ\\rightarrow 0, π$ which behaves like $n^{-1}$. We present a scaling equation that explains the transition between the canonical scaling, $n^{-4/3}$, to the new scaling behavior $n^{-1}$. The scaling equation considers the ribbon width of the individual mover integrals and parameterize the separation of the center of each mover integral's ribbon width, $Ξ=n^{-1/3}|\\sinφ|$. The amount of overlap between the mover ribbons determines the power output, and we find that for $Ξ\\ll 1$, the mover ribbons are completely coincident and $P_n \\propto n^{-1}$; for $Ξ\\gg 1$, the ribbons are independently resolved and the radiation is released at the canonical traverse intersections of the mover ribbons. We then use these new $P_n$ scalings to recalculate the gravitational radiation efficiency, $γ$. We compare these results to previous literature which found the power output at the endpoints to be divergent.",
+   "authors": [
+    "Peter A. Martin",
+    "Robert J. Scherrer"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "21 pages, 15 figures",
+   "submitted": "2026-12-09T22:59:10Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.15885v1",
+   "abs_url": "https://arxiv.org/abs/2612.15885",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "gw_score": 32.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力辐射"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "我们以解析和数值方法计算了Vachaspati-Vilenkin类宇宙弦环的功率谱$P_n$。我们发现，尖点（cusps）的经典标度律$P_n \\propto n^{-4/3}$并非对所有环角参数$φ$值都成立，特别是在端点$φ\\rightarrow 0, π$处，其行为表现为$n^{-1}$。我们给出了一个标度方程，用以解释从经典标度$n^{-4/3}$到新标度行为$n^{-1}$的转变。该标度方程考虑了各个运动积分（mover integrals）的带状宽度，并参数化了各运动积分带状宽度中心的分离程度，$Ξ=n^{-1/3}|\\sinφ|$。运动带之间的重叠量决定了功率输出，我们发现当$Ξ\\ll 1$时，运动带完全重合，$P_n \\propto n^{-1}$；当$Ξ\\gg 1$时，各带独立可分辨，辐射在运动带的经典横向交点处释放。随后我们利用这些新的$P_n$标度关系重新计算了引力辐射效率$γ$。我们将这些结果与先前文献中发现在端点处功率输出发散的结论进行了比较。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:22Z"
+  },
+  {
+   "id": "2612.16590",
+   "title": "More on the vacuum transition and gravitational memory effects of the C-metric",
+   "abstract": "The gravitational memory effect can be interpreted as the vacuum transition. In this work, we study these phenomena in the C-metric. To extract the asymptotic properties of the C-metric, we use the conformal completion formalism and modify it. The modification allows to define the gravitational vacuum in general terms, and enlarge the asymptotic symmetry group. After one computes the asymptotic shear tensor of the C-metric, and analyzes its initial and final forms, one unearths two types of the vacuum transition, namely, the supertranslation and superboost transitions. Thus, there are three types of the memory effect, the conventional displacement memory, the velocity kick memory and the new nonlinear displacement memory. The conventional displacement memory is due to the supertranslation transition, the velocity kick memory is related to the superboost transition, and the new nonlinear displacement memory occurs because of the coexistence of the both transitions. Very interestingly, although the superboost transition takes place, the 2-metric remains to be the round one in the whole process, which is beyond the usual expectation.",
+   "authors": [
+    "Shaoqi Hou"
+   ],
+   "categories": [
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "17 pages, 0 figures. comments very welcome",
+   "submitted": "2026-12-10T11:49:13Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16590v1",
+   "abs_url": "https://arxiv.org/abs/2612.16590",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "gw_score": 32.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波记忆"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "引力记忆效应可被解释为真空跃迁。本文在C度规中研究这些现象。为提取C度规的渐近性质，我们采用共形完备化形式并对其进行修改。该修改允许以一般术语定义引力真空，并扩大渐近对称群。在计算了C度规的渐近剪切张量并分析其初始与最终形式之后，可揭示出两类真空跃迁，即超平移跃迁与超推进跃迁。因此，存在三类记忆效应：常规位移记忆、速度反冲记忆以及新的非线性位移记忆。常规位移记忆源于超平移跃迁，速度反冲记忆与超推进跃迁相关，而新的非线性位移记忆则因两种跃迁的共存而出现。非常有趣的是，尽管超推进跃迁发生，2-度规在整个过程中仍保持为圆形度规，这超出了通常的预期。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:23Z"
+  },
+  {
+   "id": "2612.16762",
+   "title": "A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes",
+   "abstract": "For a Schwarzschild black hole, the energy reflected at high frequency falls exponentially on the Hawking scale. Rotation breaks this link. For the dominant gravitational mode of a Kerr hole at fixed spin $0<j<1$, we derive a reflected energy fraction $\\propto(Mω)^{-5}e^{-ω/T_\\infty}$, with $T_\\infty^{-1}=4M[3π/2+j+\\arccos j/\\sqrt{1-j^2}]$, four times the depth of $r=-ia$ in the complex tortoise coordinate. $T_\\infty$ stays finite as the Hawking temperature $T_H$ vanishes. At $j=0.998$, with rate and power left free, the fitted decay scale of the reflected energy is $7.87\\,T_H$, as predicted, and energy ratios of modes through $(5,5)$ test the amplitudes.",
+   "authors": [
+    "Jahed Abedi"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "7 pages, 3 figures; Supplemental Material (8 pages) as ancillary file; code and data at https://github.com/jahedabedi/kerr-greybody-reflection",
+   "submitted": "2026-12-10T13:39:15Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16762v1",
+   "abs_url": "https://arxiv.org/abs/2612.16762",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "gw_score": 30.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "对于史瓦西黑洞，在高频下反射的能量按霍金尺度呈指数衰减。旋转打破了这一联系。对于固定自旋 $0<j<1$ 的克尔黑洞的主导引力模式，我们推导出反射能量份额 $\\propto(Mω)^{-5}e^{-ω/T_\\infty}$，其中 $T_\\infty^{-1}=4M[3π/2+j+\\arccos j/\\sqrt{1-j^2}]$，是复乌龟坐标中 $r=-ia$ 深度的四倍。当霍金温度 $T_H$ 趋于零时，$T_\\infty$ 保持有限。在 $j=0.998$ 时，在速率和功率保持自由的情况下，反射能量的拟合衰减尺度为 $7.87\\,T_H$，与预测一致，而直至 $(5,5)$ 的各模式能量比检验了振幅。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:25Z"
+  },
+  {
+   "id": "2612.16580",
+   "title": "Detached Black Hole-White Dwarf Binaries Formed Through the Isolated Binary Evolution Channel",
+   "abstract": "Compact detached black hole (BH)-white dwarf (WD) binaries could evolve toward ultracompact X-ray binaries, tidal disruption events, low-frequency gravitational-wave (GW) sources, and long gamma-ray bursts. In this work, we systematically investigate the progenitor properties and initial parameter space of detached BH-WD binaries formed through isolated binary evolution. Adopting the convection and rotation-boosted magnetic braking prescription, our detailed binary evolution models show that BH-MS binaries with $1.0-1.5~M_\\odot$ donor stars and initial orbital periods near the bifurcation period can evolve toward compact detached BH-WD systems that can merge in a Hubble time, in which WDs' masses concentrate in a narrow range of $0.15-0.17~M_\\odot$ due to the relation between orbital periods and He WDs' masses. BH-He star binaries with $0.32-2.3~M_\\odot$ He stars and initial orbital periods of $0.04-10~\\rm days$ can also evolve into compact detached BH-WD systems. Compared with the MS channel, BH X-ray binaries evolved from the He star channel can appear as ultraluminous X-ray sources and evolve into compact detached BH-WD systems with massive WDs. Compact detached BH-WD systems evolved from these two channels could appear as low-frequency GW sources detected by LISA, in which those sources from the He star channel have relatively high signal-to-noise ratios. Measuring the chirp mass can accurately constrain the masses of the BHs within 10\\% in some compact detached BH-WD systems that evolved from the MS channel.",
+   "authors": [
+    "Yi Zhang",
+    "Kun Xu",
+    "Wen-Cong Chen"
+   ],
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.SR",
+   "comment": "16 pages, 10 figures, ApJ in press",
+   "submitted": "2026-12-10T11:38:41Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16580v1",
+   "abs_url": "https://arxiv.org/abs/2612.16580",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "astro-ph.HE",
+    "astro-ph.SR"
+   ],
+   "gw_score": 26.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波",
+    "LISA",
+    "啁啾质量"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "紧凑的分离黑洞（BH）-白矮星（WD）双星可能演化为超紧凑X射线双星、潮汐瓦解事件、低频引力波（GW）源以及长伽马射线暴。在本工作中，我们系统研究了通过孤立双星演化形成的分离BH-WD双星的祖先性质与初始参数空间。采用对流和旋转增强磁制动方案，我们详细的雙星演化模型表明，具有$1.0-1.5~M_\\odot$供体星且初始轨道周期接近分岔周期的BH-主序星（MS）双星可以演化为能在哈勃时间内并合的紧凑分离BH-WD系统，其中由于轨道周期与氦WD质量之间的关系，WD的质量集中在$0.15-0.17~M_\\odot$的狭窄范围内。具有$0.32-2.3~M_\\odot$氦星且初始轨道周期为$0.04-10~\\rm days$的BH-氦星双星也可以演化为紧凑分离BH-WD系统。与MS通道相比，从氦星通道演化而来的BH X射线双星可以表现为超亮X射线源，并演化为具有大质量WD的紧凑分离BH-WD系统。从这两个通道演化而来的紧凑分离BH-WD系统可以作为LISA探测到的低频GW源出现，其中来自氦星通道的源具有相对较高的信噪比。测量啁啾质量可以在某些从MS通道演化而来的紧凑分离BH-WD系统中将BH的质量精确限制在10\\%以内。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:27Z"
+  },
+  {
+   "id": "2612.16383",
+   "title": "Absorption of impulsive gravitational fronts by matter and by black holes",
+   "abstract": "An impulsive plane-fronted gravitational wave, the shock wave of a massless particle or of a body boosted to the speed of light, leaves in a body in equilibrium an energy fixed by the null energy that crosses its front. We prove this for minimally coupled test matter, to all orders in the strength of the wave. The formula has three consequences. First, the cross-section of any such body for gravitational waves obeys a sum rule, the counterpart of the Thomas-Reiche-Kuhn rule for light, and a bound set by its mass and its size. Second, the energies left by fronts of successive multipole degree are moments of a non-negative measure when the averaged null energy condition holds, and so obey a chain of inequalities. Schwarzschild and Kerr black holes break it, and so do absorbing surfaces in flat space. Third, in the probe limit the same sums give the energy that a Schwarzschild black hole absorbs from a passing body of large Lorentz factor, whatever the ratio of the light-crossing time of the hole to the duration of the tide. At each order in Newton's constant this is the term that grows fastest with the Lorentz factor. The known law, of seventh order, is exceeded by a factor that reaches 59, and the first correction, a tail term of eighth order, is found in closed form. A direct calculation in black-hole perturbation theory confirms both.",
+   "authors": [
+    "Mostafa 'Neo' Mohsenvand"
+   ],
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "primary_category": "gr-qc",
+   "comment": "24 pages, 2 figures, 11 tables. Programs and outputs: https://github.com/NeoVand/gravitational-camera (folder letters)",
+   "submitted": "2026-12-10T09:07:34Z",
+   "version": "1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16383v1",
+   "abs_url": "https://arxiv.org/abs/2612.16383",
+   "announcement_date": "2026-12-11",
+   "listing_categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "gw_score": 20.0,
+   "gw_confidence": "high",
+   "gw_evidence": [
+    "引力波"
+   ],
+   "gw_negative_evidence": [],
+   "judge_mode": "rule",
+   "judge_note": null,
+   "abstract_zh": "一个脉冲式平面前沿引力波，即无质量粒子或被加速至光速的物体所产生的冲击波，会在处于平衡态的物体中留下一个由穿过其前沿的零能量所确定的能量。我们对最小耦合的检验物质证明了这一点，且对波强度的所有阶均成立。该公式有三个推论。第一，任何此类物体对引力波的截面服从一个求和规则，它是光学的Thomas-Reiche-Kuhn规则的对应物，并受其质量和尺寸所设定的界限约束。第二，当平均零能量条件成立时，相继多极阶前沿所留下的能量是一个非负测度的矩，因而服从一连串不等式。Schwarzschild和Kerr黑洞违反该不等式，平直空间中的吸收面亦然。第三，在探测极限下，同样的求和给出Schwarzschild黑洞从经过的大Lorentz因子物体所吸收的能量，无论黑洞的光穿越时间与潮汐持续时间之比如何。在Newton常数的每一阶，这都是随Lorentz因子增长最快的项。已知的七阶定律被一个达到59的因子所超越，而首个修正项，即八阶的尾项，以闭合形式给出。黑洞微扰理论中的直接计算证实了二者。",
+   "translation_status": "ok",
+   "translated_at": "2026-12-11T06:02:30Z"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2612.15685",
+   "title": "Prompt response in Schwarzschild II: full small frequency regime",
+   "score": 7.0
+  },
+  {
+   "id": "2612.15761",
+   "title": "Conformal Casimir energy and the tunneling exponent of a closed universe",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15784",
+   "title": "Superradiant instability of a Lorentz-violating scalar overtone on the rotating BTZ black hole",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15843",
+   "title": "On critical collapse in the $(2+1)$-dimensional Einstein-scalar field system",
+   "score": 4.0
+  },
+  {
+   "id": "2612.15891",
+   "title": "Quantum Brownian motion of geometry",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16204",
+   "title": "\\textbf{A \\textit{b}-Mass Function in Melrose's \\textit{b}-Geometry: Gauge-Adapted Horizons, Trapped Surfaces, and a Variational Mass Bound}",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16234",
+   "title": "Fully Analytic 2PN Metric and Equations of Motion for Point-Mass $N$-Body Systems in Harmonic Coordinates",
+   "score": 4.0
+  },
+  {
+   "id": "2612.16367",
+   "title": "Black hole surrounded by a galactic halo with an inner edge",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16602",
+   "title": "Universal Master Equations for Schwarzschild Perturbations in Parity-Violating Curvature EFTs",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16732",
+   "title": "Static tidal Love numbers of Bronnikov-Ellis wormholes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16882",
+   "title": "Inflation in inverse $f(Q)$ gravity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16935",
+   "title": "Causal structure rigidity of conformally stationary spacetimes with spacelike conformal boundary",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17204",
+   "title": "Resummed Gravitational Compton Scattering off Schwarzschild Black Holes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17269",
+   "title": "Three tests for physically admissible nonlinear electromagnetic sources to the Einstein equations",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17308",
+   "title": "Tachyonic Criticality and Exact Stability Thresholds of Einasto Dark Matter Black Holes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17318",
+   "title": "Priming black hole perturbations for the strong field",
+   "score": 11.0
+  },
+  {
+   "id": "2612.15585",
+   "title": "Scalar Fields in Baryogenesis: A Role-Based Survey",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15627",
+   "title": "Secular growth beyond de Sitter inflation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15638",
+   "title": "How Black Holes Hide Information: Geometrized Eigenstate Thermalization",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15663",
+   "title": "The MOND research program: A white paper on status and prospects",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15666",
+   "title": "No-gos for Kerr-Schild Solutions in Massive Gravity and Bigravity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15674",
+   "title": "Emulating Disk Ejecta from Black Hole - Neutron Star Mergers",
+   "score": 20.0
+  },
+  {
+   "id": "2612.15681",
+   "title": "The ESPRESSO Redshift Drift Experiment. II. High-Fidelity Template of QSO J212540.96-171951.32's Lyman-α forest",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15833",
+   "title": "Inflation and the Scalar Amplitude in Asymptotically Safe Gravity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15862",
+   "title": "Supersymmetric Edges and Their de Sitter Reflections",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15961",
+   "title": "High-overtone Dirac quasinormal modes probe Kasner transitions and complex singularities",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16183",
+   "title": "Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16222",
+   "title": "Weighing an Atom's Rest Energy with Its Own Clock",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16351",
+   "title": "Lorentzian quantum cosmology with backreaction of matter",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16536",
+   "title": "Polarimetry as a tool for probing of gravity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16537",
+   "title": "Restoring Lorentz symmetry in foliated asymptotically safe quantum gravity",
+   "score": 2.0
+  },
+  {
+   "id": "2612.16545",
+   "title": "Modular quantization, Floquet CFT and gravity in (A)dS",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16548",
+   "title": "Fundamental Limits and Calibration-Free Spacetime Geometry of Gravitating Quantum Clocks",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17146",
+   "title": "Universality of the Unruh state",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17148",
+   "title": "Asymptotic structure of Galilean AdS$_3$ gravity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17264",
+   "title": "Relaxing axial charge in two dimensions: $(-1)$-form symmetry and holography",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15630",
+   "title": "VERITAS observations of blazar PKS 0446+11 coincident with astrophysical neutrino candidate IceCube-240105A",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15648",
+   "title": "The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15652",
+   "title": "Will the real Black Hole please stand up? An Intermediate-Mass Black Hole in the Globular Cluster RZ2109",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15653",
+   "title": "Multi-messenger probes of heavy dark matter in intermediate-mass black hole spikes",
+   "score": 20.0
+  },
+  {
+   "id": "2612.15721",
+   "title": "Investigating the Heart of JWST: High Resolution Mapping of the Unshocked Ejecta with JWST",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15760",
+   "title": "Galactic Center constraints disfavor resonant annihilation as the origin of the 20 GeV halo excess",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15858",
+   "title": "A Comparison of Machine-Learning Methods to Identify Rare PeV Cosmic-Ray Photons in Simulated Fluorescence-Detector Data",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16024",
+   "title": "Constraints on the Intrinsic Energy Distribution, Cosmic Evolution, and Milky Way Halo Dispersion Measure of Fast Radio Bursts",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16274",
+   "title": "Optical Insights to the Einstein Probe Fast X-ray Transients from Lulin Observatory: A New Class or Just Faint GRBs?",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16275",
+   "title": "Evolutionary dynamics of the favoured 11 M$_{\\odot}$ progenitor model of SN 2024ggi",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16661",
+   "title": "SN 2026ahvu: Very early observations of a Type Ia supernova in NGC 1433",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16799",
+   "title": "Resolving the Ansky anomaly: a binary black hole model for its quasi-periodic eruptions",
+   "score": 40.0
+  },
+  {
+   "id": "2612.16827",
+   "title": "Signatures of scale-free dynamics in blazar gamma-ray flares",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16922",
+   "title": "Embers of Active Galactic Nuclei: Ubiquitous Luminous Infrared Echoes from Tidal Disruption Events with Quasiperiodic Eruptions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16980",
+   "title": "Model misspecification, not photon noise, limits geometric inference from gamma-ray pulsar profiles",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17135",
+   "title": "The frequency-dependent energy distribution of FRB 20240114A as revealed by the Nançay Radio Telescope",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17176",
+   "title": "Physical inference of superluminous supernovae with energy-conserving flexible spectral energy distributions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15689",
+   "title": "Gentle feedback in M58: Jet-driven shocks couple efficiently to molecular gas",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15999",
+   "title": "Geometric Determination of Both Component Masses and Orbital Elements in PSR B1259-63/LS 2883",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16062",
+   "title": "PhD Thesis: Primordial black holes and stars in ultra-faint dwarf galaxies",
+   "score": 8.0
+  },
+  {
+   "id": "2612.16513",
+   "title": "The 86 GHz Ring-like Structure in M87 across Six Years of Global Millimeter VLBI Observations",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16535",
+   "title": "Formation of Supersoft X-ray Sources with Short Orbital Periods Driven by Dynamical Friction",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16735",
+   "title": "HiPERPOL: a polarimetry module for HiPERCAM on the GTC",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17079",
+   "title": "New interactions of high-energy cosmic neutrinos: From the Hubble scale to Earth",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17110",
+   "title": "Identifying Expert Labelling for Rubin Difference Detectives",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15647",
+   "title": "The Cooling Curve is All You Need: An Effective Framework for Weakly Dissipative Self-Interacting Dark Matter and Dissipation-Accelerated Core Collapse",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15665",
+   "title": "Lensing Anomalies from Wave Dark Matter in Galaxy Clusters",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15859",
+   "title": "Can peculiar flows drive apparent phantom dark energy?",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15935",
+   "title": "Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16156",
+   "title": "Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16179",
+   "title": "platypus: Cosmological Field Level Inference and Rapid Mock Generation for the Ly$α$ Forest",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16569",
+   "title": "Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17108",
+   "title": "Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17194",
+   "title": "Phantom Dark Energy from Evolving Dark Matter Mass in light of Cosmological Data",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17301",
+   "title": "Optimal Estimator for the Trispectrum Amplitude Given a Model in the Isotropic Basis",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17327",
+   "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15641",
+   "title": "Gravitational redshift analysis in galaxy clusters with GRAGAS",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15642",
+   "title": "Phase-space relic density for a secluded dark sector with no large mass hierarchy",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15658",
+   "title": "Swallowed by the Sun: Neutrino Signals from Dark Matter Absorption",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15669",
+   "title": "Gamma-Ray Line Constraints on Vector Dark Matter with Fermi-LAT, H.E.S.S., and CTAO",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15671",
+   "title": "The Rubin Observatory and the emerging moral economy of data abundance",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15678",
+   "title": "Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17097",
+   "title": "Dark Matter Relic Abundance from a Late First-Order Phase Transition",
+   "score": 18.0
+  },
+  {
+   "id": "2612.17281",
+   "title": "Delayed soliton formation in fuzzy dark matter",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17302",
+   "title": "Novel constraints on dark-matter decays using COMAP line intensity mapping",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15623",
+   "title": "The Brightness of Starlink Version 3 Satellites",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15637",
+   "title": "Bridging Imaging and Spectroscopy: A Probabilistic Multi-Modal Framework for Galaxy Property Inference",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15801",
+   "title": "Space materials spectral BRDF database for RSO photometric analysis",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16208",
+   "title": "Sunlight as a service? Designing terminator constellations of solar reflectors for lighting and energy",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16677",
+   "title": "The Bi-O edge wavefront sensor: laboratory validation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16920",
+   "title": "A Comparative Study of Deep Learning Strategies to Mitigate Simulation-Data Discrepancy in Imaging Atmospheric Cherenkov Telescope Observations: A Case Study with the CTAO LST-1",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15651",
+   "title": "On the Trail of Near-Earth Objects in Rubin Early Data Preview 2 and Beyond",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15712",
+   "title": "Effective temperature prediction for Gaia eclipsing binaries using ensemble of random forest models",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15775",
+   "title": "Gaia Data Release 4: The Exoplanet Candidate Catalogue",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16226",
+   "title": "Small Telescopes, Big Surveys: The Continuing Value of Amateur Variable Star Photometry",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16610",
+   "title": "Debris Tracing, Evolution, and Target Flux Assessment for Multiple LEO Satellite Fragmentations Considering Secondary Separation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16860",
+   "title": "A 1.1 km Baseline Quantum-Enhanced Optical Stellar Interferometer with Nanoradian Angular Resolution",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16995",
+   "title": "The inner gaseous disc of the massive young stellar object M8E IR: spatially resolved Br$γ$, Na I, and CO emission with VLTI",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17117",
+   "title": "GlycINN: Stellar Population Inference from Optical Spectra with Conditional Invertible Neural Networks",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17304",
+   "title": "Data-driven Ionization-only Background Modeling and Mitigation in XENONnT",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15654",
+   "title": "The Long Secondary Period in HD 56159 Cannot Be Caused by an Orbiting Companion",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15672",
+   "title": "The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15874",
+   "title": "Hierarchical stellar systems: the MSC catalogue and its completeness",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15890",
+   "title": "Triage of the Gaia DR4 astrometric orbits. I. A living catalog and the first neutron-star harvest",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16023",
+   "title": "Statistical Properties of Ion-scale Current Sheets Embedded within Heliospheric Current Sheets Near the Sun",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16297",
+   "title": "The Age Machine: A tool for estimating asteroseismically calibrated stellar ages for Gaia DR3 main-sequence stars. A data-driven machine learning approach",
+   "score": -4.0
+  },
+  {
+   "id": "2612.16344",
+   "title": "The Origin of Disk-center Linear Polarization in the Solar Ca II Lines",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16359",
+   "title": "Can p-modes reproduce the statistical properties of decayless kink oscillations? I. Bayesian approach",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16662",
+   "title": "The evolving inner discs of two FUor objects with optical interferometry",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16695",
+   "title": "The Brightest Self-Lensing Binaries Identified with Gaia DR4 and TESS",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17036",
+   "title": "Photospheric vortex flows and recurrent coronal heating in a Parker-type braided loop",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17038",
+   "title": "MESS-LAMOST. II. Contact Binaries in the Flux-Ratio--Mass-Ratio Plane",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17070",
+   "title": "When Starspots Masquerade as Cool Accretion: Reinterpreting Continuum Excess Emission and Accretion Rates in Young Stars",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17111",
+   "title": "Probing Dynamics in a Pseudostreamer and Implications for the Solar Wind Origin in Large-Scale Coronal Structures",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17138",
+   "title": "Wide ultracool companions to white dwarfs in Euclid DR1",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17156",
+   "title": "Circular orbits despite strong kicks: tidal and mass-transfer evolution of OB-star--black-hole binaries",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17161",
+   "title": "Three-dimensional hydrodynamical simulations of an eccentric main-sequence star merger: implications for blue straggler formation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17311",
+   "title": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15667",
+   "title": "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15691",
+   "title": "Deep H$α$ Imaging Survey of IC 348 with the Hubble Space Telescope: II. Demographics of Accreting Protoplanets on Wide Orbits",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16140",
+   "title": "How Low Can You Go? Gaia Black Hole Companions Constrain the Binary Mass Ratio Distribution for Extremely Low Values of q",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16267",
+   "title": "Fullerenes in Orion with HEFE: Evidence for Top-Down Formation from Polycyclic Aromatic Hydrocarbons",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16871",
+   "title": "Vorticity of Magnetohydrodynamic Waves in a Straight Magnetic Flux Tube with a Field-Aligned Equilibrium Flow",
+   "score": -24.0
+  },
+  {
+   "id": "2612.17150",
+   "title": "Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17295",
+   "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15602",
+   "title": "Galactic rotation curves from non-Dirichlet General Relativity without dark matter",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15611",
+   "title": "Dual AGNs from Supermassive Black Hole Pairs in Horizon Run 5",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15636",
+   "title": "A spur enters the fray: a new off-track feature in ATLAS--Aliqa Uma from Gaia DR4 and DES",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15649",
+   "title": "Following the blast: the impact of resolved supernovae on the ISM of high-redshift galaxies in the VESTRAL simulations",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15660",
+   "title": "The impact of void-centric distance on galaxy evolution",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15664",
+   "title": "A cold gas pocket enriched by early massive stars in the outskirts of a massive halo",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15670",
+   "title": "From Halos to Galaxies. XIV: Why Central Pure Disk Galaxies Survive: Halo Mass, Disk Stability, and Weak Quenching Pathways",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15675",
+   "title": "The Cosmic Ultraviolet Baryon Survey (CUBS) XI: Enriched multi-phase gas beyond the virial radius of a $\\log M_\\star/M_\\odot \\approx 8.4$ dwarf galaxy at $z=0.57$",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15788",
+   "title": "Tidally induced chemical loops during interactions and mergers",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15811",
+   "title": "Probing the AME and PAH Connection via Multi-Frequency PCA",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15977",
+   "title": "The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16387",
+   "title": "From Detection to Inference: Dust, Selection Effects, and Multiphase Gas in Dusty Star-Forming Galaxies",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16428",
+   "title": "Testing Galaxy Gas Regulation with SKAO and the ALMA Wideband Sensitivity Upgrade: A Quantitative Case Study",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16503",
+   "title": "Gaia Data Release 4: Surface brightness profiles of galaxies and the host galaxies of quasars",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16524",
+   "title": "The near infrared SED of young star clusters in the FEAST galaxies: an overview from SLUG",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16527",
+   "title": "Anisotropic escape of ultraviolet radiation from young star clusters in the local Universe",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17017",
+   "title": "Star cluster initial mass functions and mass fractions above $z\\approx 1$",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17193",
+   "title": "Enclosed Dark Matter Mass and the Stellar Mass-to-Size Ratio in Nearby Galaxies",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17218",
+   "title": "A close look at a colliding starburst pair at cosmic noon with ALMA and JWST. I. Smooth and compact gaseous disks with signs of starburst-driven feedback",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17222",
+   "title": "Stellar streams as a way to classify the tiniest satellites of the Milky Way",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17248",
+   "title": "A Global Census of the M81 Group Stellar Halo out to the Virial Radius with Euclid",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17249",
+   "title": "Phase-Space Shells from the Milky Way's Last Major Merger",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17300",
+   "title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
+   "score": 4.0
+  },
+  {
+   "id": "2612.16048",
+   "title": "Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16708",
+   "title": "Gravitational manoeuvre of dark matter: A universal modification of the Galactic velocity distribution",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15584",
+   "title": "Two-loop corrections to the bound-electron $g$ factor",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15634",
+   "title": "Which DVCS Observables Constrain Compton Form Factors?",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15643",
+   "title": "Trigger Thresholds and Soft Objects",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15661",
+   "title": "Exploring KATRIN neutrino mass data with Bayesian probabilistic modeling",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15708",
+   "title": "Semi-visible Emerging Jets from Natural Quirks",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15777",
+   "title": "Chiral Symmetry Restoration in the Quark--Meson Model under Uniform Acceleration: From the Chiral Limit to the Physical Crossover",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15827",
+   "title": "Spatial quantum kinetic equations for pair production by static electric potential steps",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15834",
+   "title": "Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15925",
+   "title": "Higher-twist corrections to the longitudinal structure function at high-inelasticity limit $y=1$ ($x=Q^2/s$)",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15954",
+   "title": "$P$-wave isobars in the infinite-volume unitary approach and their analytic continuation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16001",
+   "title": "IRIS: A Dark Matter Model from LZ Data via Agentic Amplitude Search",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16017",
+   "title": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16020",
+   "title": "Drell-Yan production at high transverse momentum in $p$-$A$ at Next-to-Leading Twist",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16228",
+   "title": "Probabilities for cut local pomeron",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16280",
+   "title": "A perspective on the rainbow-ladder truncation's scale",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16333",
+   "title": "Vector and Scalar Two-point Functions at Three Loops in Chiral Perturbation Theory",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16336",
+   "title": "What would a measurement of the weak mixing angle with reactor antineutrino-electron scattering at shallow depth require?",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16404",
+   "title": "A binding-corrected template for new-physics searches in $μe$ and $νe$ scattering at MUonE and DUNE",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16530",
+   "title": "Axial-vector quark form factor in four-loop QCD",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16554",
+   "title": "Dark Photon Searches and Dark Matter Constraints across Laboratory and Astrophysical Scales",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16571",
+   "title": "Towards Foundation Models for HEP: Learning Universal Top-Quark Event Representations",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16575",
+   "title": "Simultaneous PDF and Fragmentation Function Grids at NNLO in QCD",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16594",
+   "title": "Electroweak Renormalization to Two Loops",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16612",
+   "title": "Radiative processes at NLOPS accuracy in $e^+e^-$ collisions at flavour factories",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16614",
+   "title": "A resolution to the puzzle of field-theory string loops",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16797",
+   "title": "Quark-gluon fraction inference under generator variation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16850",
+   "title": "Probing Blazar-Boosted Dark Matter with Paleodetectors",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16869",
+   "title": "Fully-heavy hexaquarks as three-quarkonium states",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16884",
+   "title": "A minimal axion-like model for a light pseudoscalar: from the LHC to Yukawa radiation at LEP and FCC-ee",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16895",
+   "title": "Four-body semileptonic $B$ decays and the extraction of $|V_{ub}|$ in the perturbative QCD approach",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16988",
+   "title": "AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17092",
+   "title": "Two-loop QCD helicity amplitudes for jet radiation in top-quark decay",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17149",
+   "title": "Electroweak corrections in the SMEFT to $e^+e^-\\toγγ$ at future colliders",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17186",
+   "title": "Di-hadron pair invariant-mass distributions in $e^+e^-$ annihilation at NNLO in QCD",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17298",
+   "title": "Shifting small-$x$ Wilson lines to target rapidity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17310",
+   "title": "Dimension-Seven Two-Quark Contributions to Inclusive Nonleptonic \\(b\\)-Hadron Decays",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15590",
+   "title": "Ballistic-to-diffusive crossover and attractor dynamics in relativistic Fokker-Planck kinetic theory: a numerical study",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15600",
+   "title": "Functional Dimensional Regularization at Two Loops",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15655",
+   "title": "The Cost of Small Numbers: Naturalness, Arithmetic, and Tame Geometry",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15730",
+   "title": "Multi-detector event shapes from CFT correlators",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15923",
+   "title": "A Farewell to Beams",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16078",
+   "title": "QCD on Rotating Lattice with Wilson-Dirac Fermions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16853",
+   "title": "Space-time dependent correlations in electron-positron pair creation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17265",
+   "title": "The Tropical Subtraction Scheme",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17273",
+   "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15639",
+   "title": "Operator product expansion in perturbative CFTs from EFT matching",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15657",
+   "title": "Flux quantization of multiple M5 branes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15659",
+   "title": "Stretched horizons near extremal black holes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15662",
+   "title": "2D Yang-Mills, topological string theory and the AdS/CFT correspondence",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15680",
+   "title": "Collapse of Genuine Multi-Entropy in Gaussian States",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15684",
+   "title": "Renormalisation Group Flow in Long Range Ising Model with Disorder",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15705",
+   "title": "A toric kinematic space and a two-sided Crofton formula",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15870",
+   "title": "Color Singlets at Finite $N$: The Shape of Phase Space and Hidden Fermions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15944",
+   "title": "The Tail Wags the Graviton: Breakup, Exchange, and Einstein Amplitudes in Matrix Theory",
+   "score": 12.0
+  },
+  {
+   "id": "2612.16036",
+   "title": "Strings in AdS$_3$ beyond the tensionless point",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16042",
+   "title": "A magic-based black hole decoder",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16262",
+   "title": "The Neutral and Charged Superspin-3 Multiplets in the $\\mathcal{N}=2$ Grassmannian-like Coset Model",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16293",
+   "title": "Boson stars in a vector--Kalb--Ramond hybrid model and quadrupole gravitational waveforms from extreme-mass-ratio orbits",
+   "score": 8.0
+  },
+  {
+   "id": "2612.16307",
+   "title": "Itzykson-Zuber correlators: Ward identities and non-symmetric functions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16365",
+   "title": "The Seven-Loop Six-Gluon NMHV Amplitude in Planar ${\\cal N}=4$ Super-Yang-Mills Theory",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16426",
+   "title": "Zeros of Higher-Derivative Pion Amplitudes: Hidden in Plane Site",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16845",
+   "title": "Chiral higher-spin holography in flat space: representations beyond the singleton",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16861",
+   "title": "Giant graviton expansions with Wilson lines: the Schur index and the Neumann half-index",
+   "score": 8.0
+  },
+  {
+   "id": "2612.16867",
+   "title": "$p$-adic pentagon identity and state integrals on ideal triangulations",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16883",
+   "title": "A Laplacian bootstrap for the soft anomalous dimension",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16933",
+   "title": "All-Multiplicity Single-Minus Compton Amplitudes for Spinning Matter",
+   "score": 2.0
+  },
+  {
+   "id": "2612.17034",
+   "title": "Unflowing spectral flow in AdS$_3$",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17063",
+   "title": "Null octagon as hole gas",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17068",
+   "title": "Holography for AdS gravity with conformal boundary conditions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17069",
+   "title": "QCD Leading Singularities from On-Shell Diagrams and Grassmannian Integrals",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17209",
+   "title": "Quantum oscillon lifespan from particle pair production",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17237",
+   "title": "All loop NMHV final-entry cluster adjacent from the $\\bar{Q}$ equation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17254",
+   "title": "Probe brane localization in AdS/CFT",
+   "score": 2.0
+  },
+  {
+   "id": "2612.17330",
+   "title": "Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory",
+   "score": 0.0
+  },
+  {
+   "id": "2612.14637",
+   "title": "Particle creation in self-similar charged Vaidya spacetime",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15713",
+   "title": "Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16341",
+   "title": "Structure theorem and angle bound for transversal gates of quantum codes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16447",
+   "title": "When quasiparticles are not enough: Emergent integrability and exact entanglement dynamics in noisy fermions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16577",
+   "title": "Elliptic Cartier-Foata-Capelli Integrability and the Fay Identity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16659",
+   "title": "Emergent Axion Response in Topological Insulators at Finite Temperature and Chemical Potential",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17328",
+   "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16231",
+   "title": "Physics-Informed Electron-Probe Metrology for Quantitative Performance Assessment in Scanning Electron Microscopy",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16900",
+   "title": "From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC",
+   "score": 0.0
+  },
+  {
+   "id": "2612.15509",
+   "title": "Temperature configurable light-emitting diode (LED) array as a reconstructive spectrometer",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16131",
+   "title": "Experimental Reevaluation of the 68.75 keV $γ$-Ray Energy in $^{73}$Ge and Recommended Nuclear Data Value",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16384",
+   "title": "Detector-Aware Feature-Set-Embedding Attention Networks for Particle Identification in ALICE Run 3 Pb-Pb Collisions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.16632",
+   "title": "Approximate symmetries in complex networks",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17205",
+   "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
+   "score": 0.0
+  }
+ ]
+}
