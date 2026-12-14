@@ -1,0 +1,475 @@
+{
+ "announcement_date": "2026-12-14",
+ "fetched_at": "2026-12-14T06:04:35Z",
+ "source": "/list/*/new",
+ "total_new": 188,
+ "categories_scanned": [
+  "astro-ph.CO",
+  "astro-ph.GA",
+  "astro-ph.HE",
+  "astro-ph.IM",
+  "astro-ph.SR",
+  "gr-qc",
+  "hep-ph",
+  "hep-th",
+  "physics.data-an",
+  "physics.ins-det"
+ ],
+ "per_category_date": {
+  "gr-qc": "2026-12-14",
+  "astro-ph.HE": "2026-12-14",
+  "astro-ph.CO": "2026-12-14",
+  "astro-ph.IM": "2026-12-14",
+  "astro-ph.SR": "2026-12-14",
+  "astro-ph.GA": "2026-12-14",
+  "hep-ph": "2026-12-14",
+  "hep-th": "2026-12-14",
+  "physics.ins-det": "2026-12-14",
+  "physics.data-an": "2026-12-14"
+ },
+ "replacements_count": 106,
+ "gw_count": 0,
+ "papers": [],
+ "excluded": [
+  {
+   "id": "2612.17662",
+   "title": "Assessing the Robustness of Polluted White Dwarf Analyses I: A new look at SDSS J0738+1835 and GD 424",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17742",
+   "title": "Frequency Averaging of the Opacity of Expanding Supernova Envelopes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17803",
+   "title": "A Post-common envelope Brown Dwarf survivor can explain the Lithium Pollution in the White Dwarf J2317+1830",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18081",
+   "title": "SW-CAST: Solar Wind Convolutional-Attention Spatio-Temporal Forecaster",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18436",
+   "title": "The synchronized solar dynamo",
+   "score": -8.0
+  },
+  {
+   "id": "2612.18438",
+   "title": "On the impact of rotation on surface convection in intermediate-type stars",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18653",
+   "title": "A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18763",
+   "title": "Time-Series CCD Photometry of OR Andromedae: Confirmation of a Photometric Period Near 3.0 Hours",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18777",
+   "title": "Physics-Constrained Local Neural Operators with Gradient-Norm Task Balancing for Multi-Field Reconstruction of the Inner Solar Boundary State",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18935",
+   "title": "J-PAS Archaeology with narrow-band photometry: the photometric sensitivity to elemental abundances in stars",
+   "score": 0.0
+  },
+  {
+   "id": "2612.19019",
+   "title": "Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18684",
+   "title": "When stellar density traces age: Protoplanetary discs in Orion, Sco-Cen and Taurus",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17528",
+   "title": "First detection of the pure rotational spectrum of CH$_3^+$ from JWST/MIRI observations of HH 168",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17538",
+   "title": "The ALMaQUEST Survey XVIII. A tight link between Balmer-decrement-derived optical depth and molecular gas: The role of a variable $α_{CO}$",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17543",
+   "title": "Large-scale metal enrichment by reionization-era dwarf galaxies in the VESTRAL simulation",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17548",
+   "title": "CO and [CI] ladders in $z\\sim 1.5$ star-forming galaxies: Molecular gas excitation and its connection to star formation activity",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17552",
+   "title": "MIDIS: Probing Little Red Dots at the Highest Redshifts",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17577",
+   "title": "The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17784",
+   "title": "Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17874",
+   "title": "Deep H$α$ imaging of Stephan's Quintet: Extended Diffuse Ionized Gas in the Compact Galaxy Group",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18097",
+   "title": "The non-thermal pressure profile of the Perseus cluster",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18340",
+   "title": "X-shaped Radio Galaxies in the MeerKAT - South Pole Telescope survey",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18367",
+   "title": "Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18429",
+   "title": "The low rotation speeds of gas-rich UDGs cannot be explained by non-circular gas orbits",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18573",
+   "title": "ATLASGAL-selected massive clumps in the inner Galaxy XII. Detection of multiply deuterated ammonia",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18658",
+   "title": "A multi-tracer view of the cold ISM: dust, CO, and [CI] in dusty star-forming galaxies at cosmic noon",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18714",
+   "title": "No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18864",
+   "title": "Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18904",
+   "title": "SCARF: Simulating clustered star formation in the early galaxies",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17524",
+   "title": "Detecting memorization in jet generative models with neural scaling laws",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17530",
+   "title": "Naturalness from momentum dependent Higgs couplings",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17532",
+   "title": "Background-Induced Forces Are Non-Reciprocal",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17686",
+   "title": "Spin-5/2 strange $s^3q^2\\bar{s}^2$ heptaquark of the form $Λφφ$ with both parities",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17698",
+   "title": "Charmonium spectroscopy and decay observables from a physics-informed quantum neural network",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17779",
+   "title": "HL-LHC sensitivity to single production of a vectorlike quark with charge 5/3 in same-sign dilepton final states",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17793",
+   "title": "Probing virtual-photon entanglement and identical-lepton exchange interference in double-Dalitz decays",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17840",
+   "title": "Quarkonium fragmenting energy correlators",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17927",
+   "title": "Electronic and baryon-antibaryon decay widths of excited vector $ω$ mesons",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18113",
+   "title": "Beyond the Abrikosov-Nielsen-Olesen String in an SU(2) Gauge Theory",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18178",
+   "title": "Effect of different formalisms in neutrino decoherence",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18245",
+   "title": "Boosted Dark Matter Across The Cosmic Ray Energy Spectrum",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18268",
+   "title": "Boosting Top-to-charm Higgs decays with Manifold Learning",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18317",
+   "title": "Hadronic production of the $φ$-meson in $π^- p\\toφn$ near threshold",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18325",
+   "title": "Thermal NRQCD Corrections to the Heavy-Quark Potential and Their Implications for Quarkonium in Quark-gluon-plasma",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18385",
+   "title": "A right CKM unitarity triangle with $β= π/8$",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18499",
+   "title": "Gluon gravitational form factors of the proton in exclusive $Υ(1\\mathrm{S})$ photoproduction",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18606",
+   "title": "The proton charge root-mean-squared radius $r_p=\\sqrt{<r^2_{Ep}>}$ values from the spacelike region proton electric form factor data and from the muon hydrogen atoms experiments",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18656",
+   "title": "Distinct signatures of axion-like particles at neutrino experiments",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18663",
+   "title": "Dispersive analysis of $D_{s1}(2460)^{+} \\rightarrow D_s^{+} π^{+} π^{-}$ in the $D^* K$ molecular picture",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18834",
+   "title": "How special is magic in particle scattering?",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18856",
+   "title": "Toward Closing the Turner Window and the Cosmological Triangle with Reactor Axions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.19020",
+   "title": "Landau model of the electroweak phase transition",
+   "score": 9.0
+  },
+  {
+   "id": "2612.19036",
+   "title": "The Three Fates of the Proton in Minimal Unified Theories",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17589",
+   "title": "Absence of false-vacuum decay in the tilted double well: bounces, complex-time configurations, and resurgence",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17857",
+   "title": "Dynamics of Color Screening in Strongly Coupled Plasmas",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18016",
+   "title": "Thermal dilepton production rate at next-to-leading order in the quark-gluon plasma",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18164",
+   "title": "Probing high-mass hyperon resonances with the $K^{-}p \\to \\bar{K}_{2}^{*0}(1430)n$ reaction",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18235",
+   "title": "Towards Viable QCD Axions in Free Fermionic Heterotic String Models",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18442",
+   "title": "Symmetry of Defect-Seeded Bounce",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18612",
+   "title": "Calculating Stringy Scaling Violations by Higher derivative K-identities and K Recurrence relations",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17527",
+   "title": "Higher-Point Superinvariants and Correlator Bootstrap",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17534",
+   "title": "An algorithm for polynomial linear programs",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17536",
+   "title": "Displacement correlators from boundary free energy in ${\\cal N}=4$ supersymmetric Yang-Mills theory",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17556",
+   "title": "Ultraviolet coefficients from a cubic differential equation: the scaling Lee--Yang model",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17557",
+   "title": "Heat kernel and effective action on perturbed sphere",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17975",
+   "title": "Applying Noether's Theorem to the Free Scalar Field in Global AdS$_{d+1}$ Spacetime with Slow-Falloff Asymptotic Boundary Conditions for Killing Symmetries",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18437",
+   "title": "The Four-Loop Stress-Tensor Correlator: Simplicity, OPE Data and Energy Correlators",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18484",
+   "title": "Third-Way Extensions of 3D Topologically Massive and General Massive Gravities",
+   "score": 2.0
+  },
+  {
+   "id": "2612.18706",
+   "title": "Disjoint-Interval Entanglement in the Compact Boson",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18718",
+   "title": "Exact Entanglement Negativity in the Dirac CFT",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18881",
+   "title": "scone: a cone solver for the S-matrix bootstrap",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18960",
+   "title": "The Alternate Fate of Fermions in AdS: Spectral Contours and Boundary Conditions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.19003",
+   "title": "Summing up superstring scattering",
+   "score": 2.0
+  },
+  {
+   "id": "2612.19008",
+   "title": "All-order motivic solutions to the Fishnet Quantum Spectral Curve via Knizhnik--Zamolodchikov equations and the single-valuedness of the spectrum",
+   "score": 0.0
+  },
+  {
+   "id": "2612.19011",
+   "title": "Stringy Reggeons and High Energy Scattering",
+   "score": 0.0
+  },
+  {
+   "id": "2612.19013",
+   "title": "Symmetry Breaking in QED$_3$ from Anti-de Sitter Space",
+   "score": 0.0
+  },
+  {
+   "id": "2612.19035",
+   "title": "Isolated $\\mathcal{N}=1$, $D=4$ Minkowski Vacua",
+   "score": 0.0
+  },
+  {
+   "id": "2611.26392",
+   "title": "Constraint on anomalous $W^-W^+γ$ coupling in $\\ell^\\pm γ\\slashed{E}$ final state at NLO QCD",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18785",
+   "title": "Correction of List-Mode Pulse Heights from Unoptimized Trapezoidal Filtering",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18810",
+   "title": "A high-sensitivity Radon Monitoring Ensemble (RaMEn) for fabrication of next-generation dark matter detectors",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18857",
+   "title": "OBELIX: from sensor design to integration in the Belle II vertex detector upgrade",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18869",
+   "title": "Design and fabrication of a low energy recoil tracker (ALERT) for the CLAS12 spectrometer at Jefferson Laboratory",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18997",
+   "title": "Characterization of the NAPA-p2 Timing Pixel Prototype",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18152",
+   "title": "Magnonic Electron Micro-Optics for Ultrafast Transmission Electron Microscopy",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18625",
+   "title": "Electron Beam Shaping with Optically Addressed Photovoltaic Membranes",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17778",
+   "title": "A binned likelihood for stochastic models with imbalanced Monte Carlo samples",
+   "score": 0.0
+  },
+  {
+   "id": "2612.17366",
+   "title": "Estimating Multi-Omics Gene-microRNA Modules in Metastatic Colorectal Cancer through Complex Networks, Machine Learning Approaches and Higher-Order Interactions",
+   "score": 0.0
+  },
+  {
+   "id": "2612.18970",
+   "title": "Deep learning approach to the ground- and excited-state energies of particles in arbitrary one-dimensional confinement",
+   "score": 0.0
+  }
+ ]
+}
