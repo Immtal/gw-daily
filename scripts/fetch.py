@@ -247,9 +247,31 @@ def fetch_metadata(ids: list[str]) -> dict[str, dict]:
         except Exception as exc:
             log.error("元数据请求失败（%d 篇）：%s", len(chunk), exc)
         log.info("  已获取 %d/%d", len(out), len(ids))
+    # 补漏：限流时整块失败会导致"论文凭空消失"，这里对缺失的 ID 再单独试两轮
+    for attempt in (1, 2):
+        missing = [i for i in ids if i not in out]
+        if not missing:
+            break
+        log.warning("元数据缺失 %d 篇，单独重试第 %d 轮", len(missing), attempt)
+        polite_sleep()
+        for chunk in [missing[i:i + 20] for i in range(0, len(missing), 20)]:
+            try:
+                resp = http_get(API_URL, params={"id_list": ",".join(chunk),
+                                                 "max_results": str(len(chunk))}, timeout=120)
+                for p in _parse_atom(resp.text):
+                    out[p["id"]] = p
+            except Exception as exc:
+                log.warning("  重试仍失败（%d 篇）：%s", len(chunk), exc)
+            time.sleep(1.0)
+
     missing = [i for i in ids if i not in out]
     if missing:
-        log.warning("%d 篇未取到元数据：%s", len(missing), ", ".join(missing[:8]))
+        ratio = len(missing) / max(1, len(ids))
+        log.error("仍有 %d/%d 篇（%.0f%%）取不到元数据：%s",
+                  len(missing), len(ids), ratio * 100, ", ".join(missing[:8]))
+        # 缺失过多时不写批次，让任务失败并由上层重试，避免"当天悄悄少一堆论文"
+        if len(missing) > max(3, int(len(ids) * 0.02)):
+            raise RuntimeError(f"元数据缺失 {len(missing)}/{len(ids)} 篇，疑似 arXiv 限流，本次不写入")
     return out
 
 
