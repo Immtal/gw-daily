@@ -144,6 +144,40 @@ def chunked(seq: Iterable, size: int) -> Iterable[list]:
 SESSION = requests.Session()
 
 
+# --------------------------------------------------------------------------- #
+# 限速：全局节流 + 自适应退避
+#   所有请求都走 http_get，所以节流放在这一层，调用方不用各自 sleep 了。
+#   遇到 429 就把间隔调大（最多 20 秒），成功几次后再慢慢降回来。
+# --------------------------------------------------------------------------- #
+_RATE = {"next_allowed": 0.0, "interval": None}
+
+
+def _base_interval() -> float:
+    return float(load_settings().get("request_delay_sec", 3.0))
+
+
+def _interval() -> float:
+    if _RATE["interval"] is None:
+        _RATE["interval"] = _base_interval()
+    return _RATE["interval"]
+
+
+def _wait_for_slot() -> None:
+    now = time.time()
+    wait = _RATE["next_allowed"] - now
+    if wait > 0:
+        time.sleep(wait)
+    _RATE["next_allowed"] = time.time() + _interval()
+
+
+def _slow_down() -> None:
+    _RATE["interval"] = min(20.0, _interval() * 1.5)
+
+
+def _speed_up() -> None:
+    _RATE["interval"] = max(_base_interval(), _interval() * 0.9)
+
+
 def http_get(
     url: str,
     *,
@@ -152,7 +186,10 @@ def http_get(
     retries: int = 3,
     headers: dict | None = None,
 ) -> requests.Response:
-    """带退避重试的 GET。429/5xx/连接错误都会重试。"""
+    """带自适应退避重试的 GET。429/5xx/连接错误都会重试。
+
+    每次请求前都会遵守全局节流间隔，所以调用方不需要再自己 sleep。
+    """
     settings = load_settings()
     ua = settings.get("user_agent", "gw-daily/0.1")
     hdrs = {"User-Agent": ua, "Accept-Encoding": "gzip, deflate"}
@@ -161,15 +198,20 @@ def http_get(
 
     last_exc: Exception | None = None
     for attempt in range(1, retries + 1):
+        _wait_for_slot()
         try:
             resp = SESSION.get(url, params=params, headers=hdrs, timeout=timeout)
             if resp.status_code in (200, 203):
                 resp.encoding = resp.encoding or "utf-8"
+                _speed_up()
                 return resp
             if resp.status_code == 429 or 500 <= resp.status_code < 600:
-                wait = min(60, 5 * 2 ** (attempt - 1))
-                log.warning("HTTP %s：%s（第 %d/%d 次，%.0fs 后重试）",
-                            resp.status_code, url, attempt, retries, wait)
+                retry_after = resp.headers.get("Retry-After")
+                backoff = min(60, 5 * 2 ** (attempt - 1))
+                wait = max(backoff, float(retry_after) if retry_after and retry_after.isdigit() else 0)
+                _slow_down()
+                log.warning("HTTP %s：%s（第 %d/%d 次，%.0fs 后重试，当前间隔 %.0fs）",
+                            resp.status_code, url, attempt, retries, wait, _interval())
                 time.sleep(wait)
                 last_exc = RuntimeError(f"HTTP {resp.status_code} for {url}")
                 continue
@@ -184,8 +226,8 @@ def http_get(
 
 
 def polite_sleep() -> None:
-    """arXiv 建议请求间隔 3 秒。"""
-    time.sleep(float(load_settings().get("request_delay_sec", 3.0)))
+    """保留兼容：真正的节速已经在 http_get 里做了，这里不再额外等待。"""
+    return
 
 
 def env_flag(name: str) -> bool:

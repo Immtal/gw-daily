@@ -234,11 +234,10 @@ def fetch_metadata(ids: list[str]) -> dict[str, dict]:
     """按 ID 批量取标题/摘要/作者/分类。"""
     settings = load_settings()
     out: dict[str, dict] = {}
-    chunks = [ids[i:i + 100] for i in range(0, len(ids), 100)]
+    batch = int(settings.get("metadata_batch_size", 20))
+    chunks = [ids[i:i + batch] for i in range(0, len(ids), batch)]
     log.info("拉取元数据：%d 篇，分 %d 次请求", len(ids), len(chunks))
     for n, chunk in enumerate(chunks):
-        if n:
-            polite_sleep()
         params = {"id_list": ",".join(chunk), "max_results": str(len(chunk))}
         try:
             resp = http_get(API_URL, params=params, timeout=120)
@@ -262,7 +261,6 @@ def fetch_metadata(ids: list[str]) -> dict[str, dict]:
                     out[p["id"]] = p
             except Exception as exc:
                 log.warning("  重试仍失败（%d 篇）：%s", len(chunk), exc)
-            time.sleep(1.0)
 
     missing = [i for i in ids if i not in out]
     if missing:

@@ -43,5 +43,6 @@
   "title": "引力波每日公告",
   "subtitle": "arXiv 最新一次公告中与引力波相关的论文",
   "max_batches_in_index": 5000
- }
+ },
+ "metadata_batch_size": 20
 }
